@@ -2,16 +2,45 @@
 
 <p align="center">
   <a href="https://abitnav.github.io/physics-sim/">
-    <img src="https://img.shields.io/badge/Launch%20Live%203D%20Lab-GitHub%20Pages-58c4dd?style=for-the-badge&logo=githubpages&logoColor=050810" alt="Launch Live 3D Lab" />
+    <img src="https://img.shields.io/badge/Launch%20Live%20Lab-GitHub%20Pages-58c4dd?style=for-the-badge&logo=githubpages&logoColor=050810" alt="Launch Live 3D Lab" />
   </a>
-  <img src="https://img.shields.io/badge/Chapters-26%20Interactive%203D%20Sims-f0c419?style=for-the-badge" alt="26 Chapters" />
-  <img src="https://img.shields.io/badge/Style-3Blue1Brown%20%C3%97%20H.C.%20Verma-9a72ac?style=for-the-badge" alt="3Blue1Brown x HC Verma" />
-  <img src="https://img.shields.io/badge/Dependencies-Zero%20(Pure%20HTML5%20Canvas%203D)-83c167?style=for-the-badge" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/WebGL%20Shaders-5%20GPU%20GLSL%20Sims-9a72ac?style=for-the-badge" alt="WebGL Shaders" />
+  <img src="https://img.shields.io/badge/Top%20100%20Irodov-Solutions%20%2B%20Visualizers-f0c419?style=for-the-badge" alt="Top 100 Irodov" />
+  <img src="https://img.shields.io/badge/Chaos%20%26%20Curriculum-32%20Interactive%20Sims-83c167?style=for-the-badge" alt="32 Sims" />
 </p>
 
 > **Live Interactive Laboratory:** **[https://abitnav.github.io/physics-sim/](https://abitnav.github.io/physics-sim/)**
 >
-> *Drag any 3D simulation canvas to orbit the camera in real time • Adjust physical parameters live • Watch synchronized 2D graphs evolve simultaneously alongside H.C. Verma–style intuition cards.*
+> *5 Focused, Uncluttered Modes: **✨ WebGL GPU Shaders** · **⚡ Advanced & Chaos (RK4)** · **🏆 Top 100 I.E. Irodov** · **🎯 Interactive Quiz Arena** · **🔬 26-Chapter 3D Lab***
+
+---
+
+## Five Focused Interactive Modes
+
+1. **✨ GPU-Accelerated WebGL GLSL Shaders ([Launch →](https://abitnav.github.io/physics-sim/#sh-quantum))**
+   - **3D Raymarched Quantum Hydrogen Orbitals** ($|\psi_{n,l,m}(r,\theta,\phi)|^2$ for $1s, 2p_z, 3d_{z^2}, 3d_{xz}, 4f_{z^3}$ with phase coloring & cross-section slicing)
+   - **Schwarzschild Black Hole & Gravitational Lensing** (real-time geodesic light bending, photon sphere $r = 1.5 r_s$, Einstein ring & Doppler-beamed accretion disk)
+   - **GPU Coherent Wave Interference & Mach Cone** (YDSE, 5-slit grating, 6-element phased array beam steering, and supersonic Doppler shockwaves)
+   - **Electrostatic Equipotential Contours & Flowing Field Lines** (interactive draggable charge with orthogonal glowing isolines)
+   - **Complex-Potential Fluid Vorticity & Magnus Effect** (spinning cylinder Kutta–Joukowski lift, vortex dipole & Rankine oval)
+
+2. **⚡ Advanced Physics, Chaos & Nonlinear Dynamics ([Launch →](https://abitnav.github.io/physics-sim/#adv-01))**
+   - **Double Pendulum Chaos & Twin Lyapunov Divergence** (RK4 solver, dual near-identical twins $\Delta\theta_0 = 0.002\text{ rad}$, additive comet trails + $(\theta_2, \omega_2)$ Phase-Space Portrait)
+   - **3-Body Gravitational Choreography in 3D** (Chenciner–Montgomery Figure-8, Equilateral Dance & Chaotic Slingshot + live $K, U, E$ energy conservation plot)
+   - **3D Coupled Oscillators, Normal Modes & Live FFT Spectrum** (real-time discrete Fourier transform exposing exact eigenfrequencies $f_1, f_2, f_3$)
+   - **Relativistic Crossed $\vec{E} \times \vec{B}$ Cycloid Drift** (relativistic RK4 Lorentz integrator + live Lorentz factor $\gamma(t)$ & drift velocity plot)
+   - **Calculus of Variations: Brachistochrone vs. Tautochrone Race (3D)** (cycloid beats straight line & arc; tautochrone simultaneous arrival from 3 heights)
+   - **Driven Nonlinear Duffing Oscillator & Fractal Poincaré Section** (3D phase-time torus + live stroboscopic Poincaré strange attractor!)
+
+3. **🏆 Top 100 Iconic I.E. Irodov Problems — Solutions & Visualizers ([Launch →](https://abitnav.github.io/physics-sim/#irodov-1) | [Markdown Handbook](docs/irodov-top-100.md))**
+   - **All 100 hand-picked classic problems** spanning all 6 parts of I.E. Irodov (32 Mechanics · 16 Thermodynamics · 22 Electrodynamics · 12 Oscillations & Waves · 10 Optics · 8 Atomic & Nuclear).
+   - Every single problem features its **problem statement**, **"The Irodov Trick"**, **step-by-step analytical derivation**, **closed-form answer**, AND a **dedicated live animated visualizer** with interactive slider control!
+
+4. **🎯 Interactive H.C. Verma & Irodov Quiz Arena ([Launch →](https://abitnav.github.io/physics-sim/#quiz))**
+   - 32 sharp conceptual, H.C. Verma Trap, and Irodov Olympiad questions with live score/streak tracking, instant intuition breakdowns, and one-click *"Test in 3D Lab →"* jumps.
+
+5. **🔬 26-Chapter Class 11 & 12 3D Lab ([Launch →](https://abitnav.github.io/physics-sim/#ch-01))**
+   - Smooth inertia-damped 3D orbit camera with scroll zoom, optional turntable auto-orbit, and a clean tabbed inspector (`Parameters & Telemetry` | `H.C. Verma Notes` | `Quick Concept Check`).
 
 ---
 
@@ -148,22 +177,28 @@ python3 -m http.server 8000
 
 ```text
 physics-sim/
-├── index.html                      # 3Blue1Brown-inspired responsive lab shell
-├── styles.css                      # Obsidian dark theme + typography + responsive grid
+├── index.html                        # Clean 5-mode responsive workspace
+├── styles.css                        # 3Blue1Brown obsidian dark theme & tabbed inspectors
 ├── js/
-│   ├── engine.js                   # HiDPI 2D Manim plotter + custom 3D perspective camera
-│   ├── app.js                      # Chapter router, search, orbit drag, keyboard controls
-│   ├── sec1_mechanics.js           # Section I: Class 11 Mechanics (Ch 01–08)
-│   ├── sec2_thermal_waves.js       # Section II: Class 11 Thermal, SHM & Waves (Ch 09–13)
-│   ├── sec3_electromagnetism.js    # Section III: Class 12 Electromagnetism (Ch 14–20)
-│   └── sec4_optics_modern.js       # Section IV: Class 12 Optics & Modern Physics (Ch 21–26)
+│   ├── engine.js                     # HiDPI 2D Manim plotter + 3D inertia camera + RK4 + FFT
+│   ├── webgl_shaders.js              # 5 GPU GLSL shaders (Quantum, Black Hole, Waves, E-Field, Fluid)
+│   ├── sec1_mechanics.js             # Section I: Class 11 Mechanics (Ch 01–08)
+│   ├── sec2_thermal_waves.js         # Section II: Class 11 Thermal, SHM & Waves (Ch 09–13)
+│   ├── sec3_electromagnetism.js      # Section III: Class 12 Electromagnetism (Ch 14–20)
+│   ├── sec4_optics_modern.js         # Section IV: Class 12 Optics & Modern Physics (Ch 21–26)
+│   ├── sec5_advanced.js              # 6 RK4 Chaos & Nonlinear Sims (Double Pendulum, 3-Body, FFT, Duffing)
+│   ├── irodov_data.js                # Top 100 iconic I.E. Irodov problems, tricks & derivations
+│   ├── irodov_viz.js                 # 15 parametric interactive visualizers covering all 100 Irodov problems
+│   ├── quiz_data.js                  # 32 H.C. Verma & Irodov conceptual quiz questions
+│   └── app.js                        # Unified 5-mode controller, orbit inertia & hash router
 ├── docs/
-│   ├── section-1-mechanics.md      # H.C. Verma deep-dive guide: Section I
-│   ├── section-2-thermal-waves.md  # H.C. Verma deep-dive guide: Section II
+│   ├── irodov-top-100.md             # Complete Top 100 I.E. Irodov handbook & deep-links
+│   ├── section-1-mechanics.md        # H.C. Verma deep-dive guide: Section I
+│   ├── section-2-thermal-waves.md    # H.C. Verma deep-dive guide: Section II
 │   ├── section-3-electromagnetism.md # H.C. Verma deep-dive guide: Section III
-│   └── section-4-optics-modern.md  # H.C. Verma deep-dive guide: Section IV
-├── LICENSE                         # MIT License
-└── README.md                       # Master H.C. Verma reference & live links
+│   └── section-4-optics-modern.md    # H.C. Verma deep-dive guide: Section IV
+├── LICENSE                           # MIT License
+└── README.md                         # Master overview & H.C. Verma curriculum guide
 ```
 
 ---

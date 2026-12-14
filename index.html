@@ -3,70 +3,107 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Physics Sim — 3Blue1Brown-Inspired Class 11 & 12 Visual Physics Lab</title>
-  <meta name="description" content="Interactive visual physics laboratory covering all 26 Class 11 & 12 chapters (Mechanics, Thermal & Waves, Electromagnetism, Optics & Modern Physics) with real-time simulations, synchronized graphs, and H.C. Verma–style conceptual breakdowns." />
-  <meta property="og:title" content="Physics Sim — Class 11 & 12 Interactive Visual Physics Lab" />
-  <meta property="og:description" content="26 interactive Manim/3Blue1Brown-inspired physics simulations & synchronized graphs with H.C. Verma intuition cards by Abhinav Jha (aBITnav)." />
+  <title>Physics Sim — 3D, WebGL Shaders, Chaos & Top 100 Irodov Visual Lab</title>
+  <meta name="description" content="Interactive 3D & WebGL GLSL Physics Laboratory inspired by 3Blue1Brown & H.C. Verma: GPU Shaders, RK4 Chaos & Phase Portraits, Top 100 I.E. Irodov Solutions with Visualizers, Interactive Quizzes, and all 26 Class 11 & 12 Chapters." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="app-shell">
-    <!-- Left Navigation Sidebar -->
+  <!-- Global Top Navigation Bar (Calm, Uncluttered 5-Mode Switcher) -->
+  <header class="global-nav">
+    <div class="nav-brand">
+      <div class="brand-glyph">Φ</div>
+      <div>
+        <h1>Physics Sim</h1>
+        <p>3Blue1Brown × H.C. Verma × Irodov</p>
+      </div>
+    </div>
+
+    <nav class="mode-tabs" id="modeTabs" aria-label="Workspace Modes">
+      <button class="mode-tab active" data-mode="shaders">✨ WebGL Shaders</button>
+      <button class="mode-tab" data-mode="advanced">⚡ Advanced &amp; Chaos</button>
+      <button class="mode-tab" data-mode="irodov">🏆 Top 100 Irodov</button>
+      <button class="mode-tab" data-mode="quiz">🎯 Quiz Arena</button>
+      <button class="mode-tab" data-mode="curriculum">🔬 26-Ch Lab</button>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-btn" id="toggleSidebarBtn" title="Toggle Explorer Sidebar">☰</button>
+      <a class="repo-link" href="https://github.com/aBITnav/physics-sim" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+
+  <div class="workspace-shell" id="workspaceShell">
+    <!-- Collapsible Context Sidebar (adapts cleanly to active mode) -->
     <aside class="sidebar" id="sidebar">
-      <div class="brand">
-        <div class="brand-logo">Φ</div>
-        <div>
-          <h1>Physics Sim</h1>
-          <p class="brand-sub">Class 11 &amp; 12 · 3B1B Visual Lab</p>
+      <div class="sidebar-top" id="sidebarHeader">
+        <div class="search-wrap" id="searchWrap">
+          <input id="sidebarSearch" type="search" placeholder="Search..." aria-label="Filter items" />
         </div>
+        <div class="filter-pills" id="sidebarFilters"></div>
       </div>
-
-      <div class="search-wrap">
-        <input id="chapterSearch" type="search" placeholder="Filter 26 chapters (e.g. Kepler, YDSE, LCR)..." aria-label="Filter chapters" />
-      </div>
-
-      <div class="section-pills" id="sectionPills" role="tablist">
-        <button class="sec-pill active" data-section="all">All (26)</button>
-        <button class="sec-pill" data-section="1">I · Mech</button>
-        <button class="sec-pill" data-section="2">II · Therm</button>
-        <button class="sec-pill" data-section="3">III · EM</button>
-        <button class="sec-pill" data-section="4">IV · Modern</button>
-      </div>
-
-      <nav class="chapter-nav" id="chapterNav" aria-label="Physics Chapters"></nav>
-
-      <footer class="sidebar-footer">
-        <a href="https://github.com/aBITnav/physics-sim" target="_blank" rel="noopener">GitHub Repo ↗</a>
-        <span>·</span>
-        <a href="https://github.com/aBITnav" target="_blank" rel="noopener">by @aBITnav</a>
-      </footer>
+      <div class="sidebar-list" id="sidebarList"></div>
     </aside>
 
-    <!-- Main Interactive Stage -->
-    <main class="main-stage">
-      <header class="top-bar">
+    <!-- ===================== MODE 1: WEBGL SHADERS ===================== -->
+    <main class="view-pane active" id="view-shaders">
+      <div class="shader-stage">
+        <div class="shader-canvas-card">
+          <div class="card-header">
+            <div class="header-title-group">
+              <span class="pill-badge gold" id="shaderBadge">WebGL GPU</span>
+              <h2 id="shaderTitle">3D Volumetric Quantum Hydrogen Orbitals</h2>
+            </div>
+            <div class="transport-bar">
+              <span class="equation-pill" id="shaderEq">ψₙ,ₗ,ₘ(r,θ,φ)</span>
+              <button class="ctrl-btn primary" id="shPlayBtn">⏸ Pause</button>
+              <button class="ctrl-btn" id="shResetBtn">↺ Reset View</button>
+            </div>
+          </div>
+          <div class="webgl-wrap">
+            <canvas id="webglCanvas"></canvas>
+            <div class="canvas-overlay-hint">GPU GLSL 60 FPS · Drag to orbit / steer · Scroll to zoom</div>
+          </div>
+        </div>
+
+        <aside class="shader-side-panel">
+          <div class="glass-card">
+            <div class="panel-header"><h3>Shader Controls</h3><span class="muted-tag">Live Uniforms</span></div>
+            <div id="shaderControls" class="controls-list"></div>
+          </div>
+          <div class="glass-card">
+            <div class="panel-header"><h3>Physical Insight</h3><span class="pill-badge green">Intuition First</span></div>
+            <p class="insight-text" id="shaderDesc"></p>
+            <div class="hcv-callout" id="shaderHcv"></div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- ============== MODE 2 & 5: SIMULATOR STAGE (ADVANCED + 26-CH) ============== -->
+    <main class="view-pane" id="view-sim">
+      <div class="sim-top-bar">
         <div class="chapter-heading">
-          <button class="icon-btn mobile-menu-btn" id="menuToggle" aria-label="Toggle Menu">☰</button>
-          <span class="chapter-badge" id="chapterBadge">Class 11 · Section I</span>
-          <h2 id="chapterTitle">Loading...</h2>
+          <span class="pill-badge gold" id="chapterBadge">Adv 01</span>
+          <h2 id="chapterTitle">Double Pendulum Chaos</h2>
         </div>
         <div class="transport-bar">
-          <button class="ctrl-btn primary" id="btnPlayPause" title="Play / Pause (Space)">⏸ Pause</button>
-          <button class="ctrl-btn" id="btnReset" title="Reset Simulation (R)">↺ Reset</button>
-          <button class="ctrl-btn" id="btnSlowMo" title="Toggle 0.3x Slow Motion">🐢 1.0×</button>
-          <button class="ctrl-btn" id="btnPrev" title="Previous Chapter (←)">←</button>
-          <button class="ctrl-btn" id="btnNext" title="Next Chapter (→)">→</button>
+          <button class="ctrl-btn primary" id="btnPlayPause">⏸ Pause</button>
+          <button class="ctrl-btn" id="btnReset">↺ Reset</button>
+          <button class="ctrl-btn" id="btnSlowMo">🐢 1.0×</button>
+          <button class="ctrl-btn" id="btnAutoSpin" title="Toggle smooth 3D camera turntable">⟳ Orbit</button>
+          <button class="ctrl-btn" id="btnPrev" title="Previous (←)">←</button>
+          <button class="ctrl-btn" id="btnNext" title="Next (→)">→</button>
         </div>
-      </header>
+      </div>
 
-      <!-- Dual Visualization Grid: Main Simulation Canvas + Live Synchronized Graph Canvas -->
+      <!-- Spacious Dual Visualization Stage -->
       <section class="viz-grid">
-        <div class="canvas-card primary-viz">
+        <div class="canvas-card">
           <div class="card-header">
-            <span class="card-label" id="simCanvasLabel">Interactive Physical System</span>
+            <span class="card-label" id="simCanvasLabel">3D Simulation</span>
             <span class="equation-pill" id="mainEquation">F = ma</span>
           </div>
           <div class="canvas-wrap">
@@ -74,10 +111,10 @@
           </div>
         </div>
 
-        <div class="canvas-card graph-viz">
+        <div class="canvas-card">
           <div class="card-header">
-            <span class="card-label" id="graphCanvasLabel">Live Synchronized Plot</span>
-            <span class="readout-pill" id="liveReadout">t = 0.00 s</span>
+            <span class="card-label" id="graphCanvasLabel">Analytical Graph</span>
+            <span class="readout-pill" id="liveReadout">Live</span>
           </div>
           <div class="canvas-wrap">
             <canvas id="graphCanvas"></canvas>
@@ -85,34 +122,130 @@
         </div>
       </section>
 
-      <!-- Bottom Control Deck + H.C. Verma Conceptual Guide -->
-      <section class="lower-grid">
-        <div class="panel controls-panel">
-          <div class="panel-title">
-            <span>Interactive Parameters</span>
-            <span class="kbd-hint">Space: Play/Pause · R: Reset · ←/→: Navigate</span>
-          </div>
-          <div class="sliders-grid" id="controlsContainer"></div>
+      <!-- Decluttered Tabbed Bottom Inspector (No Wall-of-Text Overwhelm!) -->
+      <section class="inspector-card">
+        <div class="inspector-tabs" id="inspectorTabs">
+          <button class="insp-tab active" data-tab="controls">🎛 Parameters &amp; Telemetry</button>
+          <button class="insp-tab" data-tab="notes">📖 H.C. Verma Intuition &amp; Traps</button>
+          <button class="insp-tab" data-tab="quickquiz">🎯 Quick Concept Check</button>
+          <span class="shortcut-hint">Space: Play/Pause · R: Reset · ←/→: Step</span>
+        </div>
+
+        <div class="insp-body active" id="insp-controls">
+          <div class="controls-grid" id="controlsContainer"></div>
           <div class="metrics-strip" id="metricsStrip"></div>
         </div>
 
-        <div class="panel hcv-panel">
-          <div class="panel-title">
-            <span>H.C. Verma Conceptual Breakdown</span>
-            <span class="hcv-tag">Intuition First</span>
-          </div>
-          <div class="hcv-body" id="hcvContainer"></div>
+        <div class="insp-body" id="insp-notes">
+          <div class="hcv-grid" id="hcvContainer"></div>
+        </div>
+
+        <div class="insp-body" id="insp-quickquiz">
+          <div id="chapterQuizBox"></div>
         </div>
       </section>
     </main>
+
+    <!-- ===================== MODE 3: TOP 100 IRODOV ===================== -->
+    <main class="view-pane" id="view-irodov">
+      <div class="irodov-header-bar">
+        <div class="chapter-heading">
+          <span class="pill-badge gold" id="irRankBadge">#01 · Irodov 1.12</span>
+          <span class="pill-badge purple" id="irPartBadge">Part I · Mechanics</span>
+          <span class="pill-badge coral" id="irDiffBadge">Classic Trick</span>
+        </div>
+        <div class="transport-bar">
+          <button class="ctrl-btn" id="irPrevBtn">← Prev Problem</button>
+          <button class="ctrl-btn" id="irNextBtn">Next Problem →</button>
+        </div>
+      </div>
+
+      <h2 class="irodov-title" id="irTitle">Three Particles Chasing Along an Equilateral Triangle</h2>
+
+      <div class="irodov-grid">
+        <!-- Left: Live Animated Visualizer + Slider -->
+        <div class="canvas-card">
+          <div class="card-header">
+            <span class="card-label">Live Problem Visualization</span>
+            <span class="readout-pill" id="irVizLabel">Interactive Model</span>
+          </div>
+          <div class="canvas-wrap irodov-canvas-wrap">
+            <canvas id="irodovCanvas"></canvas>
+          </div>
+          <div class="irodov-slider-bar">
+            <span class="control-label" id="irSliderLabel">Parameter</span>
+            <input type="range" id="irSlider" min="0.4" max="2.0" step="0.05" value="1.0" />
+            <span class="control-val" id="irSliderVal">1.00</span>
+          </div>
+        </div>
+
+        <!-- Right: Problem Statement, Irodov Trick & Toggleable Solution -->
+        <div class="irodov-solution-col">
+          <div class="glass-card">
+            <div class="panel-header"><h3>Problem Statement</h3><span class="muted-tag" id="irTopicTag">Kinematics</span></div>
+            <p class="irodov-statement" id="irStatement"></p>
+          </div>
+
+          <div class="glass-card trick-card">
+            <div class="panel-header"><h3>💡 The Irodov Trick (Key Physical Insight)</h3></div>
+            <p id="irTrick"></p>
+          </div>
+
+          <div class="glass-card">
+            <div class="panel-header">
+              <h3>Step-by-Step Analytical Solution</h3>
+              <button class="ctrl-btn primary" id="irRevealBtn">👁 Hide / Show Solution</button>
+            </div>
+            <div id="irSolutionBody">
+              <ol class="ir-steps" id="irSteps"></ol>
+              <div class="ir-answer-box">
+                <span class="ans-label">FINAL ANSWER</span>
+                <span class="ans-val" id="irAnswer"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===================== MODE 4: INTERACTIVE QUIZ ARENA ===================== -->
+    <main class="view-pane" id="view-quiz">
+      <div class="quiz-arena-shell">
+        <div class="quiz-scoreboard">
+          <div>
+            <h2>H.C. Verma &amp; Irodov Conceptual Arena</h2>
+            <p>Test your physical intuition against classic JEE Advanced &amp; Physics Olympiad traps—then verify directly in the 3D lab.</p>
+          </div>
+          <div class="score-chips">
+            <div class="score-chip"><span class="sk">SCORE</span><span class="sv" id="qzScore">0 / 0</span></div>
+            <div class="score-chip"><span class="sk">STREAK</span><span class="sv gold" id="qzStreak">0 🔥</span></div>
+            <button class="ctrl-btn" id="qzResetBtn">↺ Reset Score</button>
+          </div>
+        </div>
+
+        <div class="quiz-filter-row" id="quizFilters">
+          <button class="sec-pill active" data-qfilter="all">All (32)</button>
+          <button class="sec-pill" data-qfilter="H.C. Verma Trap">H.C. Verma Traps</button>
+          <button class="sec-pill" data-qfilter="Irodov Olympiad">Irodov Olympiad</button>
+          <button class="sec-pill" data-qfilter="Concept Check">Concept Checks</button>
+        </div>
+
+        <div class="glass-card quiz-stage-card" id="quizStageCard"></div>
+      </div>
+    </main>
   </div>
 
-  <!-- Modular Section Scripts (Zero build step, instant GitHub Pages loading) -->
+  <!-- Scripts -->
   <script src="js/engine.js"></script>
+  <script src="js/webgl_shaders.js"></script>
   <script src="js/sec1_mechanics.js"></script>
   <script src="js/sec2_thermal_waves.js"></script>
   <script src="js/sec3_electromagnetism.js"></script>
   <script src="js/sec4_optics_modern.js"></script>
+  <script src="js/sec5_advanced.js"></script>
+  <script src="js/irodov_data.js"></script>
+  <script src="js/irodov_viz.js"></script>
+  <script src="js/quiz_data.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

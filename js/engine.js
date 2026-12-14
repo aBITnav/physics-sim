@@ -187,6 +187,57 @@ PhysSim.drawPlot = function (ctx, w, h, opts) {
     }
   }
 
+  // Reference lines (horizontal / vertical)
+  (opts.hLines || []).forEach((hl) => {
+    const py = mapY(hl.y);
+    if (py < pad.t || py > pad.t + ph) return;
+    ctx.save();
+    ctx.strokeStyle = hl.color || 'rgba(240, 196, 25, 0.45)';
+    ctx.setLineDash([4, 4]);
+    ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.moveTo(pad.l, py); ctx.lineTo(pad.l + pw, py); ctx.stroke();
+    if (hl.label) {
+      ctx.fillStyle = hl.color || '#f0c419';
+      ctx.font = '600 10px "JetBrains Mono", monospace';
+      ctx.fillText(hl.label, pad.l + 6, py - 4);
+    }
+    ctx.restore();
+  });
+  (opts.vLines || []).forEach((vl) => {
+    const px = mapX(vl.x);
+    if (px < pad.l || px > pad.l + pw) return;
+    ctx.save();
+    ctx.strokeStyle = vl.color || 'rgba(88, 196, 221, 0.45)';
+    ctx.setLineDash([4, 4]);
+    ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.moveTo(px, pad.t); ctx.lineTo(px, pad.t + ph); ctx.stroke();
+    if (vl.label) {
+      ctx.fillStyle = vl.color || '#58c4dd';
+      ctx.font = '600 10px "JetBrains Mono", monospace';
+      ctx.fillText(vl.label, px + 5, pad.t + 12);
+    }
+    ctx.restore();
+  });
+
+  // Scatter points (Poincare sections / phase samples)
+  (opts.scatter || []).forEach((sc) => {
+    if (!sc.pts || !sc.pts.length) return;
+    ctx.save();
+    ctx.fillStyle = sc.color || '#f0c419';
+    ctx.shadowColor = sc.color || '#f0c419';
+    ctx.shadowBlur = sc.glow ? 6 : 0;
+    const rad = sc.r || 2.1;
+    for (const [x, y] of sc.pts) {
+      if (!Number.isFinite(x) || !Number.isFinite(y)) continue;
+      const px = mapX(x), py = mapY(y);
+      if (px < pad.l || px > pad.l + pw || py < pad.t || py > pad.t + ph) continue;
+      ctx.beginPath();
+      ctx.arc(px, py, rad, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  });
+
   // Series lines
   (opts.series || []).forEach((s) => {
     if (!s.pts || s.pts.length < 2) return;
@@ -253,8 +304,27 @@ PhysSim.cam = {
   pitch: 0.36,
   dist: 7.5,
   fov: 520,
+  zoom: 1.0,
+  targetZoom: 1.0,
+  velYaw: 0,
+  velPitch: 0,
   autoSpin: false,
   dragging: false,
+};
+
+PhysSim.stepCamera = function (dt) {
+  const c = PhysSim.cam;
+  if (!c.dragging) {
+    c.yaw += c.velYaw * dt * 60;
+    c.pitch = Math.max(-1.25, Math.min(1.25, c.pitch + c.velPitch * dt * 60));
+    const damp = Math.pow(0.88, dt * 60);
+    c.velYaw *= damp;
+    c.velPitch *= damp;
+    if (Math.abs(c.velYaw) < 1e-4) c.velYaw = 0;
+    if (Math.abs(c.velPitch) < 1e-4) c.velPitch = 0;
+    if (c.autoSpin) c.yaw += dt * 0.28;
+  }
+  c.zoom += (c.targetZoom - c.zoom) * Math.min(1, dt * 10);
 };
 
 PhysSim.project3D = function (x, y, z, w, h, camOverride) {
@@ -267,7 +337,7 @@ PhysSim.project3D = function (x, y, z, w, h, camOverride) {
   const y2 = y * cp - z1 * sp;
   const z2 = y * sp + z1 * cp + c.dist;
   const safeZ = Math.max(0.6, z2);
-  const scale = c.fov / safeZ;
+  const scale = (c.fov * (c.zoom || 1.0)) / safeZ;
   return {
     sx: w * 0.5 + x1 * scale,
     sy: h * 0.54 - y2 * scale,
@@ -399,10 +469,96 @@ PhysSim.drawBox3D = function (ctx, w, h, cx, cy, cz, sx, sy, sz, strokeColor = '
 
 PhysSim.draw3DHint = function (ctx, w, h) {
   ctx.save();
-  ctx.fillStyle = 'rgba(148, 163, 184, 0.65)';
+  ctx.fillStyle = 'rgba(148, 163, 184, 0.62)';
   ctx.font = '11px "JetBrains Mono", monospace';
   ctx.textAlign = 'right';
-  ctx.fillText('3D · Drag to orbit', w - 12, h - 10);
+  ctx.fillText('3D · Drag orbit · Scroll zoom', w - 12, h - 10);
   ctx.restore();
+};
+
+/* Luminous tapered comet trail in 3D (additive bloom aesthetic) */
+PhysSim.drawTrail3D = function (ctx, w, h, pts, hexColor, maxWidth = 3.0, cam) {
+  if (!pts || pts.length < 2) return;
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.lineCap = 'round';
+  const n = pts.length;
+  const step = Math.max(1, Math.floor(n / 140));
+  for (let i = step; i < n; i += step) {
+    const frac = i / n;
+    const p0 = PhysSim.project3D(pts[i - step][0], pts[i - step][1], pts[i - step][2], w, h, cam);
+    const p1 = PhysSim.project3D(pts[i][0], pts[i][1], pts[i][2], w, h, cam);
+    ctx.strokeStyle = hexColor;
+    ctx.globalAlpha = Math.pow(frac, 1.8) * 0.85;
+    ctx.lineWidth = Math.max(0.7, maxWidth * frac);
+    ctx.beginPath();
+    ctx.moveTo(p0.sx, p0.sy);
+    ctx.lineTo(p1.sx, p1.sy);
+    ctx.stroke();
+  }
+  ctx.restore();
+};
+
+/* Luminous tapered comet trail in 2D */
+PhysSim.drawTrail2D = function (ctx, pts, hexColor, maxWidth = 3.0) {
+  if (!pts || pts.length < 2) return;
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.lineCap = 'round';
+  const n = pts.length;
+  const step = Math.max(1, Math.floor(n / 160));
+  for (let i = step; i < n; i += step) {
+    const frac = i / n;
+    ctx.strokeStyle = hexColor;
+    ctx.globalAlpha = Math.pow(frac, 1.7) * 0.88;
+    ctx.lineWidth = Math.max(0.7, maxWidth * frac);
+    ctx.beginPath();
+    ctx.moveTo(pts[i - step][0], pts[i - step][1]);
+    ctx.lineTo(pts[i][0], pts[i][1]);
+    ctx.stroke();
+  }
+  ctx.restore();
+};
+
+/* 4th-order Runge-Kutta (RK4) integrator for arbitrary state vectors */
+PhysSim.rk4 = function (y, dt, derivFn) {
+  const n = y.length;
+  const k1 = derivFn(y);
+  const y2 = new Array(n);
+  for (let i = 0; i < n; i++) y2[i] = y[i] + 0.5 * dt * k1[i];
+  const k2 = derivFn(y2);
+  const y3 = new Array(n);
+  for (let i = 0; i < n; i++) y3[i] = y[i] + 0.5 * dt * k2[i];
+  const k3 = derivFn(y3);
+  const y4 = new Array(n);
+  for (let i = 0; i < n; i++) y4[i] = y[i] + dt * k3[i];
+  const k4 = derivFn(y4);
+  const out = new Array(n);
+  for (let i = 0; i < n; i++) out[i] = y[i] + (dt / 6) * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]);
+  return out;
+};
+
+/* Normalized Discrete Fourier Magnitude Spectrum for live FFT graphs */
+PhysSim.computeSpectrum = function (samples, sampleRate, maxBins = 40) {
+  const N = samples.length;
+  if (N < 8) return [];
+  const mean = samples.reduce((a, b) => a + b, 0) / N;
+  const bins = Math.min(maxBins, Math.floor(N / 2));
+  const pts = [];
+  for (let k = 0; k <= bins; k++) {
+    let re = 0, im = 0;
+    const freq = (k * sampleRate) / N;
+    for (let n = 0; n < N; n++) {
+      // Hann window suppresses spectral leakage
+      const win = 0.5 * (1 - Math.cos((2 * Math.PI * n) / (N - 1)));
+      const v = (samples[n] - mean) * win;
+      const ang = (2 * Math.PI * k * n) / N;
+      re += v * Math.cos(ang);
+      im -= v * Math.sin(ang);
+    }
+    const mag = (2 / N) * Math.hypot(re, im);
+    pts.push([freq, mag]);
+  }
+  return pts;
 };
 
