@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Physics Sim — 3Blue1Brown-Inspired Class 11 & 12 Visual Physics Lab</title>
+  <meta name="description" content="Interactive visual physics laboratory covering all 26 Class 11 & 12 chapters (Mechanics, Thermal & Waves, Electromagnetism, Optics & Modern Physics) with real-time simulations, synchronized graphs, and H.C. Verma–style conceptual breakdowns." />
+  <meta property="og:title" content="Physics Sim — Class 11 & 12 Interactive Visual Physics Lab" />
+  <meta property="og:description" content="26 interactive Manim/3Blue1Brown-inspired physics simulations & synchronized graphs with H.C. Verma intuition cards by Abhinav Jha (aBITnav)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Navigation Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">Φ</div>
+        <div>
+          <h1>Physics Sim</h1>
+          <p class="brand-sub">Class 11 &amp; 12 · 3B1B Visual Lab</p>
+        </div>
+      </div>
+
+      <div class="search-wrap">
+        <input id="chapterSearch" type="search" placeholder="Filter 26 chapters (e.g. Kepler, YDSE, LCR)..." aria-label="Filter chapters" />
+      </div>
+
+      <div class="section-pills" id="sectionPills" role="tablist">
+        <button class="sec-pill active" data-section="all">All (26)</button>
+        <button class="sec-pill" data-section="1">I · Mech</button>
+        <button class="sec-pill" data-section="2">II · Therm</button>
+        <button class="sec-pill" data-section="3">III · EM</button>
+        <button class="sec-pill" data-section="4">IV · Modern</button>
+      </div>
+
+      <nav class="chapter-nav" id="chapterNav" aria-label="Physics Chapters"></nav>
+
+      <footer class="sidebar-footer">
+        <a href="https://github.com/aBITnav/physics-sim" target="_blank" rel="noopener">GitHub Repo ↗</a>
+        <span>·</span>
+        <a href="https://github.com/aBITnav" target="_blank" rel="noopener">by @aBITnav</a>
+      </footer>
+    </aside>
+
+    <!-- Main Interactive Stage -->
+    <main class="main-stage">
+      <header class="top-bar">
+        <div class="chapter-heading">
+          <button class="icon-btn mobile-menu-btn" id="menuToggle" aria-label="Toggle Menu">☰</button>
+          <span class="chapter-badge" id="chapterBadge">Class 11 · Section I</span>
+          <h2 id="chapterTitle">Loading...</h2>
+        </div>
+        <div class="transport-bar">
+          <button class="ctrl-btn primary" id="btnPlayPause" title="Play / Pause (Space)">⏸ Pause</button>
+          <button class="ctrl-btn" id="btnReset" title="Reset Simulation (R)">↺ Reset</button>
+          <button class="ctrl-btn" id="btnSlowMo" title="Toggle 0.3x Slow Motion">🐢 1.0×</button>
+          <button class="ctrl-btn" id="btnPrev" title="Previous Chapter (←)">←</button>
+          <button class="ctrl-btn" id="btnNext" title="Next Chapter (→)">→</button>
+        </div>
+      </header>
+
+      <!-- Dual Visualization Grid: Main Simulation Canvas + Live Synchronized Graph Canvas -->
+      <section class="viz-grid">
+        <div class="canvas-card primary-viz">
+          <div class="card-header">
+            <span class="card-label" id="simCanvasLabel">Interactive Physical System</span>
+            <span class="equation-pill" id="mainEquation">F = ma</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="simCanvas"></canvas>
+          </div>
+        </div>
+
+        <div class="canvas-card graph-viz">
+          <div class="card-header">
+            <span class="card-label" id="graphCanvasLabel">Live Synchronized Plot</span>
+            <span class="readout-pill" id="liveReadout">t = 0.00 s</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="graphCanvas"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Control Deck + H.C. Verma Conceptual Guide -->
+      <section class="lower-grid">
+        <div class="panel controls-panel">
+          <div class="panel-title">
+            <span>Interactive Parameters</span>
+            <span class="kbd-hint">Space: Play/Pause · R: Reset · ←/→: Navigate</span>
+          </div>
+          <div class="sliders-grid" id="controlsContainer"></div>
+          <div class="metrics-strip" id="metricsStrip"></div>
+        </div>
+
+        <div class="panel hcv-panel">
+          <div class="panel-title">
+            <span>H.C. Verma Conceptual Breakdown</span>
+            <span class="hcv-tag">Intuition First</span>
+          </div>
+          <div class="hcv-body" id="hcvContainer"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modular Section Scripts (Zero build step, instant GitHub Pages loading) -->
+  <script src="js/engine.js"></script>
+  <script src="js/sec1_mechanics.js"></script>
+  <script src="js/sec2_thermal_waves.js"></script>
+  <script src="js/sec3_electromagnetism.js"></script>
+  <script src="js/sec4_optics_modern.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
