@@ -2,12 +2,12 @@
 
 > *"Classical physics works magnificently until you squeeze light through two narrow slits, shine violet light onto sodium metal, or ask why an orbiting electron doesn't spiral into the nucleus in $10^{-11}$ seconds."* — H.C. Verma style
 
-[Launch Section IV Live 3D Lab →](https://abitnav.github.io/physics-sim/#ch-21)
+[Launch Section IV Live 3D Lab →](https://eabhisoft.github.io/physics-sim/#ch-21)
 
 ---
 
 ## Chapter 21 — Ray Optics: 3D Thin Lens Ray Tracer
-**Live 3D Sim:** [`#ch-21` — 3D Optical Bench, Principal Rays & $v(u)$ Hyperbola](https://abitnav.github.io/physics-sim/#ch-21)
+**Live 3D Sim:** [`#ch-21` — 3D Optical Bench, Principal Rays & $v(u)$ Hyperbola](https://eabhisoft.github.io/physics-sim/#ch-21)
 
 ### Physical Intuition
 When light's wavelength $\lambda$ is tiny compared to apertures and lenses, waves travel in straight rays obeying **Fermat's Principle of Least Time**. A curved glass surface bends parallel rays toward a single focal point because rays passing through the thicker center spend more time in slow glass ($v = c/n$), allowing the outer rays—traveling a longer geometric distance in air—to arrive at the focus in exact **phase synchrony**.
@@ -26,7 +26,7 @@ When light's wavelength $\lambda$ is tiny compared to apertures and lenses, wave
 ---
 
 ## Chapter 22 — Wave Optics: 3D Young's Double Slit (YDSE)
-**Live 3D Sim:** [`#ch-22` — 3D Coherent Wavefront Surface, Spectral Fringes & $\text{sinc}^2$ Envelope](https://abitnav.github.io/physics-sim/#ch-22)
+**Live 3D Sim:** [`#ch-22` — 3D Coherent Wavefront Surface, Spectral Fringes & $\text{sinc}^2$ Envelope](https://eabhisoft.github.io/physics-sim/#ch-22)
 
 ### Physical Intuition
 Light is a wave, and waves carry **phase**. When coherent light emerges from two narrow slits separated by $d$, every point on the distant screen sits at a path difference $\Delta x \approx d\sin\theta$. Where $\Delta x = n\lambda$, crests reinforce crests into blazing maxima; where $\Delta x = (n + \frac{1}{2})\lambda$, crests annihilate troughs into darkness. Add finite slit width $a$, and **single-slit diffraction** wraps an overarching $\text{sinc}^2(\beta)$ modulation envelope around the interference fringes—causing "missing orders" whenever $d/a$ is an integer!
@@ -45,7 +45,7 @@ Light is a wave, and waves carry **phase**. When coherent light emerges from two
 ---
 
 ## Chapter 23 — Dual Nature: Photoelectric Effect
-**Live 3D Sim:** [`#ch-23` — 3D Vacuum Phototube, Photon Stream & Einstein $K_{\max}(\nu)$ Line](https://abitnav.github.io/physics-sim/#ch-23)
+**Live 3D Sim:** [`#ch-23` — 3D Vacuum Phototube, Photon Stream & Einstein $K_{\max}(\nu)$ Line](https://eabhisoft.github.io/physics-sim/#ch-23)
 
 ### Physical Intuition
 Classical wave theory predicted that *any* color of light—if made bright enough—should slowly pump energy into metal electrons until they boil out. Experiment violently disagreed: **red light, even at blinding intensity, ejects zero electrons from sodium**, while a feeble whisper of violet light ejects electrons instantaneously! Einstein's revolutionary explanation (1905): light interacts in discrete energy packets (**photons**) of energy $E = h\nu$, and each emission is a **one-photon, one-electron** collision.
@@ -67,7 +67,7 @@ Classical wave theory predicted that *any* color of light—if made bright enoug
 ---
 
 ## Chapter 24 — Atoms: 3D Bohr Model & Spectral Lines
-**Live 3D Sim:** [`#ch-24` — 3D Tilted Bohr Orbits, Photon Emission & Hydrogen Energy Ladder](https://abitnav.github.io/physics-sim/#ch-24)
+**Live 3D Sim:** [`#ch-24` — 3D Tilted Bohr Orbits, Photon Emission & Hydrogen Energy Ladder](https://eabhisoft.github.io/physics-sim/#ch-24)
 
 ### Physical Intuition
 Classical electrodynamics doomed Rutherford's nuclear atom: an accelerating orbiting electron should radiate continuously and crash into the nucleus in $\sim 10^{-11}\text{ s}$. Bohr rescued the atom by postulating **quantized stationary orbits** where angular momentum comes in integer multiples of $\hbar$—equivalently, where the electron's **de Broglie standing wave** fits an exact integer number of wavelengths around the circumference ($2\pi r = n\lambda$)! Light is emitted or absorbed *only* during discrete quantum jumps between levels.
@@ -90,7 +90,7 @@ Classical electrodynamics doomed Rutherford's nuclear atom: an accelerating orbi
 ---
 
 ## Chapter 25 — Nuclei & Radioactive Decay Law
-**Live 3D Sim:** [`#ch-25` — 3D $5\times 5\times 5$ Stochastic Radioactive Lattice & $N(t)$ Decay Curve](https://abitnav.github.io/physics-sim/#ch-25)
+**Live 3D Sim:** [`#ch-25` — 3D $5\times 5\times 5$ Stochastic Radioactive Lattice & $N(t)$ Decay Curve](https://eabhisoft.github.io/physics-sim/#ch-25)
 
 ### Physical Intuition
 Radioactive decay is **fundamentally quantum-probabilistic and memoryless**: a nucleus that has survived for a million years has the *exact same* probability $\lambda\,dt$ of decaying in the next second as a brand-new nucleus! For a small sample of $125$ nuclei (as in our 3D lattice), the decay curve steps down stochastically with Poisson fluctuations; for macroscopic samples ($N \sim 10^{23}$), the Law of Large Numbers smooths it into the exact exponential $N(t) = N_0 e^{-\lambda t}$.
@@ -111,7 +111,7 @@ Radioactive decay is **fundamentally quantum-probabilistic and memoryless**: a n
 ---
 
 ## Chapter 26 — Semiconductors: p-n Junction & Diode $I$-$V$
-**Live 3D Sim:** [`#ch-26` — 3D p-n Junction Depletion Zone & Shockley Diode $I$-$V$ Curve](https://abitnav.github.io/physics-sim/#ch-26)
+**Live 3D Sim:** [`#ch-26` — 3D p-n Junction Depletion Zone & Shockley Diode $I$-$V$ Curve](https://eabhisoft.github.io/physics-sim/#ch-26)
 
 ### Physical Intuition
 Press a p-type semiconductor (rich in holes) against an n-type semiconductor (rich in electrons). Immediately, concentration gradients drive **diffusion** across the boundary: electrons diffuse into the p-side and holes into the n-side, recombining and leaving behind bare, immobile charged dopant ions ($-$ on p-side, $+$ on n-side). This uncovered **depletion layer** builds an internal **barrier electric field** pointing from $N \to P$ that pushes minority carriers backward (**drift**) until $I_{\text{drift}} = I_{\text{diffusion}}$ in dynamic equilibrium!

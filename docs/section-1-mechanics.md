@@ -2,12 +2,12 @@
 
 > *"Do not memorize a formula until you have asked: what physical quantity is staying constant, what is causing the change, and in which frame of reference am I standing?"* — in the spirit of Prof. H.C. Verma (*Concepts of Physics, Vol. 1*)
 
-[Launch Section I Live 3D Lab →](https://abitnav.github.io/physics-sim/#ch-01)
+[Launch Section I Live 3D Lab →](https://eabhisoft.github.io/physics-sim/#ch-01)
 
 ---
 
 ## Chapter 01 — Units, Dimensions & Error Propagation
-**Live 3D Sim:** [`#ch-01` — 3D Uncertainty Shell & Error Propagation](https://abitnav.github.io/physics-sim/#ch-01)
+**Live 3D Sim:** [`#ch-01` — 3D Uncertainty Shell & Error Propagation](https://eabhisoft.github.io/physics-sim/#ch-01)
 
 ### Physical Intuition
 Physics is an experimental science: every measurement is an interval, never a mathematical real number. When you measure length $L$, breadth $B$, and height $H$ of a cuboid, the true volume does not live at a single point—it lives inside a **3D uncertainty shell** bounded by $L \pm \Delta L$, $B \pm \Delta B$, $H \pm \Delta H$.
@@ -27,7 +27,7 @@ Physics is an experimental science: every measurement is an interval, never a ma
 ---
 
 ## Chapter 02 — Kinematics: 3D Projectile Motion & Air Drag
-**Live 3D Sim:** [`#ch-02` — 3D Projectile with Air Drag & Crosswind](https://abitnav.github.io/physics-sim/#ch-02)
+**Live 3D Sim:** [`#ch-02` — 3D Projectile with Air Drag & Crosswind](https://eabhisoft.github.io/physics-sim/#ch-02)
 
 ### Physical Intuition
 Galileo's deepest kinematic insight is **independence of orthogonal motions**: gravity pulls strictly along $-\hat{y}$, so in vacuum the horizontal velocity $v_x$ is untouched while $v_y$ evolves linearly with time. The moment you turn on quadratic air drag $\vec{F}_d = -c |\vec{v}_{\text{rel}}|\vec{v}_{\text{rel}}$ or a lateral crosswind $\vec{w}$, the $x, y, z$ axes **couple nonlinearly**—the trajectory loses its symmetry, bends sideways out of the launch plane, and reaches maximum range at a launch angle **below $45^\circ$**.
@@ -47,7 +47,7 @@ Galileo's deepest kinematic insight is **independence of orthogonal motions**: g
 ---
 
 ## Chapter 03 — Laws of Motion & Friction (FBD)
-**Live 3D Sim:** [`#ch-03` — 3D Inclined Plane, Live FBD & Static-to-Kinetic Transition](https://abitnav.github.io/physics-sim/#ch-03)
+**Live 3D Sim:** [`#ch-03` — 3D Inclined Plane, Live FBD & Static-to-Kinetic Transition](https://eabhisoft.github.io/physics-sim/#ch-03)
 
 ### Physical Intuition
 Newton's Second Law $\sum \vec{F} = m\vec{a}$ is not a definition of force—it is a dynamical law valid only in **inertial frames**, requiring a ruthless discipline: isolate the body, draw **only** the forces exerted *on* it by external agents (never forces it exerts on others, and never $m\vec{a}$ as a "force"), and resolve along the acceleration axis.
@@ -70,7 +70,7 @@ Static friction $f_s$ is the most misunderstood force in mechanics: it is **self
 ---
 
 ## Chapter 04 — Work, Energy & Potential Wells
-**Live 3D Sim:** [`#ch-04` — 3D Double-Well Potential Surface & Phase Space Portrait](https://abitnav.github.io/physics-sim/#ch-04)
+**Live 3D Sim:** [`#ch-04` — 3D Double-Well Potential Surface & Phase Space Portrait](https://eabhisoft.github.io/physics-sim/#ch-04)
 
 ### Physical Intuition
 Forces tell you how velocity changes in time; energy tells you how speed changes in **space**. Whenever a force is **conservative** ($\oint \vec{F}\cdot d\vec{r} = 0$, equivalently $\vec{F} = -\nabla U$), you can sculpt the entire physics of the system into a **potential energy landscape $U(x)$**. A particle of total mechanical energy $E$ behaves like a marble rolling without friction on that curve—confined strictly to regions where $U(x) \le E$, turning around where $U(x) = E$.
@@ -93,7 +93,7 @@ Forces tell you how velocity changes in time; energy tells you how speed changes
 ---
 
 ## Chapter 05 — Centre of Mass & Collisions
-**Live 3D Sim:** [`#ch-05` — 3D Collision Chamber, COM Trajectory & Energy Loss](https://abitnav.github.io/physics-sim/#ch-05)
+**Live 3D Sim:** [`#ch-05` — 3D Collision Chamber, COM Trajectory & Energy Loss](https://eabhisoft.github.io/physics-sim/#ch-05)
 
 ### Physical Intuition
 No matter how violent an internal explosion or collision is, **internal forces cancel in action-reaction pairs**. Consequently, the Centre of Mass (COM) glides smoothly as if the entire system's mass were concentrated at one point subject *only* to external forces. Viewing any collision from the **Zero-Momentum (COM) Frame** collapses messy algebra into pure symmetry: two bodies approach head-on, compress their mutual deformation potential energy, and rebound with speeds scaled simply by the coefficient of restitution $e$.
@@ -114,7 +114,7 @@ No matter how violent an internal explosion or collision is, **internal forces c
 ---
 
 ## Chapter 06 — Rotational Mechanics: Rolling Race
-**Live 3D Sim:** [`#ch-06` — 3D Rolling Race: Solid Sphere vs. Disc vs. Ring](https://abitnav.github.io/physics-sim/#ch-06)
+**Live 3D Sim:** [`#ch-06` — 3D Rolling Race: Solid Sphere vs. Disc vs. Ring](https://eabhisoft.github.io/physics-sim/#ch-06)
 
 ### Physical Intuition
 Drop a solid sphere, a flat disc, and a hollow ring of *any* masses and *any* radii down the same rough incline. Which wins? **Always the solid sphere**, regardless of its mass or radius! Why? Gravity gives each body potential energy $mgh$, which must be split between translational kinetic energy $\frac{1}{2}mv^2$ and rotational kinetic energy $\frac{1}{2}I\omega^2 = \frac{1}{2}\beta mv^2$ (where $I = \beta mR^2$). The smaller the mass-distribution factor $\beta$, the less energy gets "locked up" in spin and the more goes into forward translation.
@@ -138,7 +138,7 @@ Drop a solid sphere, a flat disc, and a hollow ring of *any* masses and *any* ra
 ---
 
 ## Chapter 07 — Gravitation & Kepler Orbital Mechanics
-**Live 3D Sim:** [`#ch-07` — 3D Inclined Kepler Orbit, Equal-Area Sweep & Escape Threshold](https://abitnav.github.io/physics-sim/#ch-07)
+**Live 3D Sim:** [`#ch-07` — 3D Inclined Kepler Orbit, Equal-Area Sweep & Escape Threshold](https://eabhisoft.github.io/physics-sim/#ch-07)
 
 ### Physical Intuition
 Every central force $\vec{F}(\vec{r}) = f(r)\hat{r}$ exerts **zero torque** about the force center ($\vec{\tau} = \vec{r} \times \vec{F} = \vec{0}$). Two monumental consequences follow immediately:
@@ -162,7 +162,7 @@ Every central force $\vec{F}(\vec{r}) = f(r)\hat{r}$ exerts **zero torque** abou
 ---
 
 ## Chapter 08 — Fluid Mechanics: Bernoulli & Torricelli Jet
-**Live 3D Sim:** [`#ch-08` — 3D Tank, Bernoulli Streamline & Torricelli Efflux](https://abitnav.github.io/physics-sim/#ch-08)
+**Live 3D Sim:** [`#ch-08` — 3D Tank, Bernoulli Streamline & Torricelli Efflux](https://eabhisoft.github.io/physics-sim/#ch-08)
 
 ### Physical Intuition
 Bernoulli's equation is simply the **Work-Energy Theorem written per unit volume** for an ideal fluid (incompressible, non-viscous, steady, irrotational flow along a streamline). Where streamlines crowd together (continuity: $A_1 v_1 = A_2 v_2$), the fluid must accelerate—and the only thing available to push it faster is a **pressure drop** from behind to front.

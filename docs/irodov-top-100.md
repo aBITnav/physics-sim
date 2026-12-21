@@ -1,6 +1,6 @@
 # Top 100 Iconic I.E. Irodov Problems — Solutions, Tricks & Live Visualizers
 
-> **Interactive Explorer with Live Animated Visualizers:** [Launch Top 100 Irodov Lab →](https://abitnav.github.io/physics-sim/#irodov-1)
+> **Interactive Explorer with Live Animated Visualizers:** [Launch Top 100 Irodov Lab →](https://eabhisoft.github.io/physics-sim/#irodov-1)
 
 Curated set of **100 classic problems** from I.E. Irodov (*Problems in General Physics*) spanning all 6 parts. Every entry includes **The Irodov Trick**, step-by-step analytical derivation, exact closed-form answer, and a one-click live interactive visualization.
 
@@ -8,113 +8,113 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 
 | Rank | Irodov # | Part | Topic | Difficulty | Problem & Live Visualizer | Final Answer |
 | :-: | :-: | :-: | :--- | :---: | :--- | :--- |
-| 1 | **1.12** | 1 | Kinematics | `Classic Trick` | [Three Particles Chasing Along an Equilateral Triangle](https://abitnav.github.io/physics-sim/#irodov-1) | `t = 2a / (3v)` |
-| 2 | **1.13** | 1 | Kinematics | `Olympiad` | [Perpendicular Constant-Speed Chase Curve](https://abitnav.github.io/physics-sim/#irodov-2) | `r_∞ = l / 2` |
-| 3 | **1.29** | 1 | Projectile | `JEE Adv` | [Minimum Launch Speed Over a High Wall (Safety Parabola)](https://abitnav.github.io/physics-sim/#irodov-3) | `v_min = √[ g (h + √(s² + h²)) ]` |
-| 4 | **1.34** | 1 | Projectile | `Classic Trick` | [Elastic Bounces Down an Inclined Plane](https://abitnav.github.io/physics-sim/#irodov-4) | `L = 8 h sin α` |
-| 5 | **1.46** | 1 | Curvilinear | `JEE Adv` | [Radius of Curvature of a Projectile Trajectory](https://abitnav.github.io/physics-sim/#irodov-5) | `R_min = (v₀² cos²α) / g` |
-| 6 | **1.62** | 1 | Dynamics | `Classic Trick` | [Minimum Pulling Force on a Rough Horizontal Floor](https://abitnav.github.io/physics-sim/#irodov-6) | `F_min = μmg / √(1 + μ²),   α = arctan(μ)` |
-| 7 | **1.71** | 1 | Dynamics | `JEE Adv` | [Block Sliding Down a Smooth Movable Wedge](https://abitnav.github.io/physics-sim/#irodov-7) | `A = (m g sin α cos α) / (M + m sin²α)` |
-| 8 | **1.77** | 1 | Constraints | `Olympiad` | [Double-Pulley Constraint on an Accelerating Wedge](https://abitnav.github.io/physics-sim/#irodov-8) | `a_rel = g(m₂ − m₁ sin α) / (m₁ + m₂ − ...)` |
-| 9 | **1.88** | 1 | Circular Motion | `Olympiad` | [Bead on a Rotating Vertical Hoop (Pitchfork Bifurcation)](https://abitnav.github.io/physics-sim/#irodov-9) | `θ = 0 (ω ≤ √(g/R)),   cos θ = g/(ω²R) (ω > √(g/R))` |
-| 10 | **1.97** | 1 | Work & Energy | `Classic Trick` | [Particle Detaching From a Smooth Hemisphere](https://abitnav.github.io/physics-sim/#irodov-10) | `cos θ = 2/3  (θ ≈ 48.2°),   v = √(2gR / 3)` |
-| 11 | **1.115** | 1 | Work & Energy | `JEE Adv` | [Uniform Chain Slipping Off a Smooth Table](https://abitnav.github.io/physics-sim/#irodov-11) | `v = √[ g (l² − l₀²) / l ]` |
-| 12 | **1.148** | 1 | Work & Energy | `Olympiad` | [Chain Released Along a Smooth Hemisphere](https://abitnav.github.io/physics-sim/#irodov-12) | `a₀ = (gR / l) [1 − cos(l / R)]` |
-| 13 | **1.163** | 1 | Variable Mass | `Classic Trick` | [Meshchersky Equation & Tsiolkovsky Rocket Velocity](https://abitnav.github.io/physics-sim/#irodov-13) | `v = u ln(m₀ / m)` |
-| 14 | **1.178** | 1 | Variable Mass | `JEE Adv` | [Sand Falling Onto a Constant-Speed Conveyor Belt](https://abitnav.github.io/physics-sim/#irodov-14) | `F = μv,   P_motor = μv²  (50% heat loss!)` |
-| 15 | **1.196** | 1 | Collisions | `JEE Adv` | [Elastic Collision in COM Frame & Maximum Deflection Angle](https://abitnav.github.io/physics-sim/#irodov-15) | `sin θ_max = m₂ / m₁   (for m₁ > m₂)` |
-| 16 | **1.212** | 1 | Gravitation | `Olympiad` | [Minimum Impulse to Escape or Enter a Hohmann Transfer](https://abitnav.github.io/physics-sim/#irodov-16) | `Δv₁ = √(GM/r₁) · [√(2r₂/(r₁+r₂)) − 1]` |
-| 17 | **1.224** | 1 | Gravitation | `Classic Trick` | [Uniform Gravity Inside an Eccentric Spherical Cavity](https://abitnav.github.io/physics-sim/#irodov-17) | `g = −(4/3) π G ρ a   (Uniform everywhere inside!)` |
-| 18 | **1.236** | 1 | Gravitation | `JEE Adv` | [Gravitational Tunnel Through a Chord of Earth](https://abitnav.github.io/physics-sim/#irodov-18) | `T = 2π √(R / g) ≈ 84.6 min   (One-way = 42.3 min)` |
-| 19 | **1.255** | 1 | Rotation | `Classic Trick` | [The Rolling Spool / Yo-Yo Critical Pull Angle](https://abitnav.github.io/physics-sim/#irodov-19) | `Rolls forward if cos α > r/R, backward if cos α < r/R` |
-| 20 | **1.269** | 1 | Rotation | `Olympiad` | [Solid Cylinder Rolling on an Accelerated Plank](https://abitnav.github.io/physics-sim/#irodov-20) | `a_cm = a₀ / 3,   f = m a₀ / 3` |
-| 21 | **1.278** | 1 | Rotation | `Olympiad` | [Slender Rod Falling Against a Smooth Vertical Wall](https://abitnav.github.io/physics-sim/#irodov-21) | `cos θ = 2/3   (θ ≈ 48.2° — identical to the hemisphere!)` |
-| 22 | **1.287** | 1 | Rotation | `JEE Adv` | [Center of Percussion (Sweet Spot of a Pivoted Rod)](https://abitnav.github.io/physics-sim/#irodov-22) | `x = 2l / 3   from the pivot` |
-| 23 | **1.295** | 1 | Gyroscope | `Olympiad` | [Steady Precession of a Fast Spinning Gyroscope](https://abitnav.github.io/physics-sim/#irodov-23) | `Ω = m g l / (I ω)` |
-| 24 | **1.318** | 1 | Fluids | `JEE Adv` | [Emptying Time of a Cylindrical Tank (Torricelli)](https://abitnav.github.io/physics-sim/#irodov-24) | `T = (S₁ / S₂) √(2H / g)` |
-| 25 | **1.326** | 1 | Fluids | `Classic Trick` | [Paraboloid Free Surface of a Rotating Liquid](https://abitnav.github.io/physics-sim/#irodov-25) | `z(r) = z₀ + ω² r² / (2g)` |
-| 26 | **1.342** | 1 | Relativity | `JEE Adv` | [Relativistic Muon Survival & Length Contraction](https://abitnav.github.io/physics-sim/#irodov-26) | `L_lab = γ v τ₀ = v τ₀ / √(1 − v²/c²)` |
-| 27 | **1.358** | 1 | Relativity | `Olympiad` | [Relativistic Inelastic Collision & Rest Mass Creation](https://abitnav.github.io/physics-sim/#irodov-27) | `M = m √[ 4 + 2T / (mc²) ]` |
-| 28 | **1.258** | 1 | Rotation | `JEE Adv` | [Transition From Pure Sliding to Pure Rolling (Bowling Ball)](https://abitnav.github.io/physics-sim/#irodov-28) | `v_f = (5/7) v₀,   t₁ = 2v₀ / (7μg)` |
-| 29 | **1.132** | 1 | Work & Energy | `JEE Adv` | [Minimum Speed to Loop a Vertical Circle (String vs. Rod)](https://abitnav.github.io/physics-sim/#irodov-29) | `String: √(5gR)   &#124;   Rigid Rod: √(4gR)` |
-| 30 | **1.218** | 1 | Gravitation | `Olympiad` | [Double-Star Binary Orbit Period](https://abitnav.github.io/physics-sim/#irodov-30) | `T = 2π √[ d³ / G(m₁ + m₂) ]` |
-| 31 | **1.274** | 1 | Rotation | `Olympiad` | [Solid Sphere Rolling Inside a Fixed Concave Bowl](https://abitnav.github.io/physics-sim/#irodov-31) | `T = 2π √[ 7(R − r) / (5g) ]` |
-| 32 | **1.304** | 1 | Elasticity | `JEE Adv` | [Elongation of a Heavy Rotating Rod Under Centrifugal Tension](https://abitnav.github.io/physics-sim/#irodov-32) | `Δl = ρ ω² l³ / (3Y)` |
-| 33 | **2.14** | 2 | Ideal Gas | `JEE Adv` | [Isothermal Barometric Formula & Atmospheric Scale Height](https://abitnav.github.io/physics-sim/#irodov-33) | `P(h) = P₀ exp(−Mgh / RT)` |
-| 34 | **2.28** | 2 | First Law | `Classic Trick` | [Molar Heat Capacity of a Polytropic Process (PVⁿ = const)](https://abitnav.github.io/physics-sim/#irodov-34) | `C = R/(γ − 1) + R/(1 − n)   (Negative for 1 < n < γ!)` |
-| 35 | **2.45** | 2 | Thermodynamics | `Olympiad` | [Adiabatic Oscillation Frequency of a Piston (Rüchardt Experiment)](https://abitnav.github.io/physics-sim/#irodov-35) | `ω = S √(γ P₀ / m V₀)` |
-| 36 | **2.58** | 2 | First Law | `JEE Adv` | [Maximum Temperature Reached Along a Linear P–V Path](https://abitnav.github.io/physics-sim/#irodov-36) | `T_max = P₀² / (4 α R)   at V = P₀/(2α)` |
-| 37 | **2.72** | 2 | Kinetic Theory | `Classic Trick` | [Maxwell–Boltzmann Most Probable vs. RMS Speed Ratio](https://abitnav.github.io/physics-sim/#irodov-37) | `v_p = √(2RT/M) < ⟨v⟩ = √(8RT/πM) < v_rms = √(3RT/M)` |
-| 38 | **2.91** | 2 | Kinetic Theory | `JEE Adv` | [Mean Free Path & Effusion Rate Through a Pinhole](https://abitnav.github.io/physics-sim/#irodov-38) | `λ = k_B T / (√2 π d² P)` |
-| 39 | **2.114** | 2 | Heat Engines | `JEE Adv` | [Otto Cycle (Internal Combustion) Thermal Efficiency](https://abitnav.github.io/physics-sim/#irodov-39) | `η_Otto = 1 − 1 / r^{γ−1}` |
-| 40 | **2.129** | 2 | Entropy | `Olympiad` | [Maximum Work Extractable From Two Finite Thermal Bodies](https://abitnav.github.io/physics-sim/#irodov-40) | `T_f = √(T₁ T₂),   W_max = C (√T₁ − √T₂)²` |
-| 41 | **2.156** | 2 | Surface Tension | `Classic Trick` | [Coalescence of Two Soap Bubbles Under Isothermal Conditions](https://abitnav.github.io/physics-sim/#irodov-41) | `P₀(R³ − r₁³ − r₂³) + 4σ(R² − r₁² − r₂²) = 0` |
-| 42 | **2.174** | 2 | Surface Tension | `JEE Adv` | [Capillary Rise in a Tube of Insufficient Length](https://abitnav.github.io/physics-sim/#irodov-42) | `No overflow! New meniscus radius R′ = 2σ / (ρgh)` |
-| 43 | **2.198** | 2 | Real Gases | `Olympiad` | [Van der Waals Critical Constants & Critical Compressibility](https://abitnav.github.io/physics-sim/#irodov-43) | `V_c = 3b,  P_c = a/(27b²),  T_c = 8a/(27Rb),  Z_c = 3/8` |
-| 44 | **2.226** | 2 | Heat Transfer | `JEE Adv` | [Steady-State Temperature Profile of a Spherical Thermal Shell](https://abitnav.github.io/physics-sim/#irodov-44) | `Φ = 4πk r₁ r₂ (T₁ − T₂) / (r₂ − r₁)` |
-| 45 | **2.39** | 2 | First Law | `Classic Trick` | [Entropy & Work of Irreversible Free Expansion vs. Reversible Isotherm](https://abitnav.github.io/physics-sim/#irodov-45) | `Free: Q=W=0, ΔS = R ln 2  &#124;  Rev: Q=W=RT ln 2, ΔS = R ln 2` |
-| 46 | **2.64** | 2 | Thermodynamics | `JEE Adv` | [Heating a Gas Inside a Spring-Loaded Piston Cylinder](https://abitnav.github.io/physics-sim/#irodov-46) | `C = C_V + R / 2` |
-| 47 | **2.118** | 2 | Heat Engines | `Olympiad` | [Efficiency of a Triangular Cycle on a P–V Diagram](https://abitnav.github.io/physics-sim/#irodov-47) | `η = 8 / 21 ≈ 38.1%  (Classic HCV/Irodov trap!)` |
-| 48 | **2.244** | 2 | Radiation | `JEE Adv` | [Cooling Time & Equilibrium Temperature With Radiation Shields](https://abitnav.github.io/physics-sim/#irodov-48) | `Φ_N = Φ₀ / (N + 1)` |
-| 49 | **3.12** | 3 | Electrostatics | `Classic Trick` | [Maximum Axial Electric Field of a Uniformly Charged Ring](https://abitnav.github.io/physics-sim/#irodov-49) | `x_max = ±R / √2,   T_small = 2π √(4πε₀ m R³ / Qq)` |
-| 50 | **3.38** | 3 | Gauss Law | `Classic Trick` | [Uniform Electric Field Inside an Eccentric Charged Sphere Cavity](https://abitnav.github.io/physics-sim/#irodov-50) | `E = ρ a / (3ε₀)   (Strictly uniform!)` |
-| 51 | **3.55** | 3 | Conductors | `Olympiad` | [Method of Images: Point Charge Near a Grounded Conducting Plane](https://abitnav.github.io/physics-sim/#irodov-51) | `F = q² / (16πε₀ d²),   W_∞ = q² / (16πε₀ d)` |
-| 52 | **3.74** | 3 | Capacitors | `JEE Adv` | [Electrostatic Pull-In Force on a Dielectric Slab](https://abitnav.github.io/physics-sim/#irodov-52) | `F = ε₀ (ε − 1) b V² / (2d)` |
-| 53 | **3.92** | 3 | Electrostatics | `Olympiad` | [Electrostatic Self-Energy & Electrostatic Pressure of a Charged Shell](https://abitnav.github.io/physics-sim/#irodov-53) | `P_e = σ² / (2ε₀) = ½ ε₀ E²` |
-| 54 | **3.124** | 3 | Conductors | `Olympiad` | [Uncharged Conducting Sphere Placed in a Uniform Electric Field](https://abitnav.github.io/physics-sim/#irodov-54) | `σ(θ) = 3 ε₀ E₀ cos θ,   E_max = 3 E₀` |
-| 55 | **3.148** | 3 | Circuits | `Classic Trick` | [Resistance Between Adjacent Nodes of an Infinite 2D Square Grid](https://abitnav.github.io/physics-sim/#irodov-55) | `R_AB = r / 2   (Pure symmetry magic!)` |
-| 56 | **3.154** | 3 | Circuits | `Classic Trick` | [Infinite Resistor Ladder & the Golden Ratio](https://abitnav.github.io/physics-sim/#irodov-56) | `R_eq = ½ [ r₁ + √(r₁² + 4 r₁ r₂) ]  (= φr if r₁ = r₂ = r)` |
-| 57 | **3.172** | 3 | RC Circuits | `JEE Adv` | [Universal 50% Heat Dissipation in Capacitor Charging / Sharing](https://abitnav.github.io/physics-sim/#irodov-57) | `H = ½ [ C₁ C₂ / (C₁ + C₂) ] V₀²` |
-| 58 | **3.196** | 3 | Current & Fields | `Olympiad` | [Self-Discharge Time Constant of a Leaky Dielectric Capacitor](https://abitnav.github.io/physics-sim/#irodov-58) | `τ = R C = ρ ε ε₀   (Geometry-independent!)` |
-| 59 | **3.214** | 3 | Magnetism | `JEE Adv` | [Magnetic Field Uniformity of Helmholtz Coils](https://abitnav.github.io/physics-sim/#irodov-59) | `d = R,   B_mid = (4/5)^{3/2} (μ₀ I / R)` |
-| 60 | **3.252** | 3 | Magnetism | `Olympiad` | [Magnetic Mirror Trap & Adiabatic Invariant μ](https://abitnav.github.io/physics-sim/#irodov-60) | `B_reflect = B₀ / sin²α₀   (Loss cone: sin α₀ < √(B₀/B_max))` |
-| 61 | **3.274** | 3 | EM Induction | `JEE Adv` | [Conducting Rod Sliding Down Tilted Rails in a Magnetic Field](https://abitnav.github.io/physics-sim/#irodov-61) | `v_term = (m g R sin α) / (B² l² cos²α)` |
-| 62 | **3.298** | 3 | EM Induction | `Classic Trick` | [Faraday Homopolar Disc Generator](https://abitnav.github.io/physics-sim/#irodov-62) | `E = ½ B ω R²` |
-| 63 | **3.314** | 3 | EM Induction | `Olympiad` | [The Betatron 2:1 Magnetic Flux Condition](https://abitnav.github.io/physics-sim/#irodov-63) | `B_orbit = ½ ⟨B⟩_enclosed   (Widerøe 2:1 Condition)` |
-| 64 | **3.336** | 3 | Inductance | `JEE Adv` | [Current Division Between Two Parallel Inductors & Flux Conservation](https://abitnav.github.io/physics-sim/#irodov-64) | `I = −Φ_ext / L   (Total flux strictly conserved!)` |
-| 65 | **3.358** | 3 | AC & LC | `JEE Adv` | [Maximum Current & Charge in an Undamped LC Tank Circuit](https://abitnav.github.io/physics-sim/#irodov-65) | `I_max = V₀ √(C / L),   ω = 1 / √(LC)` |
-| 66 | **3.374** | 3 | Maxwell / Poynting | `Olympiad` | [Poynting Vector Flow Into a Joule-Heating Cylindrical Wire!](https://abitnav.github.io/physics-sim/#irodov-66) | `S = V I / (2π a l) radially INWARD  ⇒  ∮ S·dA = I² R!` |
-| 67 | **3.229** | 3 | Magnetism | `JEE Adv` | [Magnetic Field Inside an Off-Center Cylindrical Cavity in a Wire](https://abitnav.github.io/physics-sim/#irodov-67) | `B = ½ μ₀ (J × a)   (Uniform inside cavity!)` |
-| 68 | **3.344** | 3 | Inductance | `JEE Adv` | [Magnetic Energy & Inductance per Unit Length of a Coaxial Cable](https://abitnav.github.io/physics-sim/#irodov-68) | `L′ = (μ₀ / 2π) ln(b / a),   v = 1/√(L′C′) = c` |
-| 69 | **3.26** | 3 | Electrostatics | `JEE Adv` | [Electric Field of a Finite Uniformly Charged Rod (Perpendicular Bisector)](https://abitnav.github.io/physics-sim/#irodov-69) | `E = λ L / [ 2πε₀ y √(L² + y²) ]` |
-| 70 | **3.394** | 3 | EM Waves | `Olympiad` | [Displacement Current Inside a Charging Circular Parallel-Plate Capacitor](https://abitnav.github.io/physics-sim/#irodov-70) | `B(r < R) = μ₀ I r / (2π R²),   B(r ≥ R) = μ₀ I / (2π r)` |
-| 71 | **4.12** | 4 | SHM | `Classic Trick` | [Minimum Period of a Physical Pendulum & Center of Oscillation](https://abitnav.github.io/physics-sim/#irodov-71) | `l_opt = k,   T_min = 2π √(2k / g)` |
-| 72 | **4.26** | 4 | SHM | `JEE Adv` | [Oscillation of a Liquid Column Inside a U-Tube](https://abitnav.github.io/physics-sim/#irodov-72) | `T = 2π √[ L / (g(sin α + sin β)) ]` |
-| 73 | **4.42** | 4 | SHM | `Olympiad` | [Effective Mass of a Heavy Spring (The Famous m_s / 3 Result)](https://abitnav.github.io/physics-sim/#irodov-73) | `ω = √[ k / (M + m_s / 3) ]` |
-| 74 | **4.58** | 4 | Coupled SHM | `Olympiad` | [Two Identical Pendulums Coupled by a Weak Spring (Energy Beats)](https://abitnav.github.io/physics-sim/#irodov-74) | `t_transfer = π / (ω₂ − ω₁) ≈ (π m / k) √(g / l)` |
-| 75 | **4.74** | 4 | Damped SHM | `JEE Adv` | [Quality Factor Q & Logarithmic Decrement of a Damped Oscillator](https://abitnav.github.io/physics-sim/#irodov-75) | `Q = π / λ = ω₀ / (2β) ≈ 2π / (ΔE/E)_cycle` |
-| 76 | **4.92** | 4 | Forced SHM | `Olympiad` | [Displacement Resonance vs. Velocity Resonance Frequency](https://abitnav.github.io/physics-sim/#irodov-76) | `ω_amp = √(ω₀² − 2β²)   &#124;   ω_vel = ω_power = ω₀` |
-| 77 | **4.115** | 4 | Waves | `JEE Adv` | [Reflection & Transmission of a Pulse at a String Density Junction](https://abitnav.github.io/physics-sim/#irodov-77) | `r = (v₂ − v₁)/(v₂ + v₁),   t = 2v₂/(v₁ + v₂)` |
-| 78 | **4.138** | 4 | Acoustics | `JEE Adv` | [Doppler Beat Frequency From a Moving Sound Source + Wall Echo](https://abitnav.github.io/physics-sim/#irodov-78) | `f_beat = 2 u f₀ / (v − u)` |
-| 79 | **4.156** | 4 | Standing Waves | `Classic Trick` | [Energy Density & Energy Flow Inside a Standing Wave](https://abitnav.github.io/physics-sim/#irodov-79) | `u_K peaks at antinodes, u_P peaks at nodes; zero energy crosses nodes` |
-| 80 | **4.172** | 4 | Dispersion | `Olympiad` | [Phase Velocity vs. Group Velocity of Deep-Water Gravity Waves](https://abitnav.github.io/physics-sim/#irodov-80) | `v_g = dω/dk = ½ v_p   (Crests move 2× faster than packet!)` |
-| 81 | **4.33** | 4 | SHM | `JEE Adv` | [Two-Body Spring System & Reduced Mass Frequency](https://abitnav.github.io/physics-sim/#irodov-81) | `ω = √[ k(m₁ + m₂) / (m₁ m₂) ]` |
-| 82 | **4.124** | 4 | Waves | `Olympiad` | [Time for a Pulse to Climb a Heavy Hanging Rope](https://abitnav.github.io/physics-sim/#irodov-82) | `T = 2 √(L / g)   (Uniform pulse acceleration a = g/2!)` |
-| 83 | **5.14** | 5 | Ray Optics | `JEE Adv` | [Minimum Deviation in a Prism & Critical No-Emergence Angle](https://abitnav.github.io/physics-sim/#irodov-83) | `n = sin[(A + δ_m)/2] / sin(A/2),   A_max = 2 arcsin(1/n)` |
-| 84 | **5.32** | 5 | Ray Optics | `JEE Adv` | [Silvered Plano-Convex Lens Equivalent Mirror](https://abitnav.github.io/physics-sim/#irodov-84) | `Flat silvered: R/[2(n−1)]   &#124;   Curved silvered: R/(2n)` |
-| 85 | **5.48** | 5 | GRIN Optics | `Olympiad` | [Curved Light Ray in a Gradient-Index Medium (Mirage Equation)](https://abitnav.github.io/physics-sim/#irodov-85) | `y(x) = (α / 4) x²   (Exact parabolic mirage ray!)` |
-| 86 | **5.66** | 5 | Interference | `Classic Trick` | [YDSE Fringe Shift From a Thin Transparent Slab](https://abitnav.github.io/physics-sim/#irodov-86) | `Δy = (n − 1) t D / d,   ΔN = (n − 1) t / λ` |
-| 87 | **5.78** | 5 | Interference | `JEE Adv` | [Newton’s Rings & Why the Center Spot Is Dark](https://abitnav.github.io/physics-sim/#irodov-87) | `r_m(dark) = √(m λ R)   (Center dark due to π reflection shift)` |
-| 88 | **5.96** | 5 | Interference | `JEE Adv` | [Anti-Reflection Thin-Film Coating on Camera Lenses](https://abitnav.github.io/physics-sim/#irodov-88) | `n_f = √n_g,   t_min = λ / (4 n_f)` |
-| 89 | **5.114** | 5 | Diffraction | `JEE Adv` | [Fraunhofer Single-Slit Diffraction & Rayleigh Resolution Limit](https://abitnav.github.io/physics-sim/#irodov-89) | `Slit: Δθ_0 = 2λ/a   &#124;   Circular Aperture: θ_R = 1.22 λ / D` |
-| 90 | **5.134** | 5 | Diffraction | `Olympiad` | [Missing Orders in Double-Slit & Resolving Power of a Grating](https://abitnav.github.io/physics-sim/#irodov-90) | `Missing orders: m = p(d/a)   &#124;   Resolving Power: R = m N` |
-| 91 | **5.162** | 5 | Polarization | `Classic Trick` | [Brewster’s Angle & Malus’s Law Through N Cascaded Polarizers](https://abitnav.github.io/physics-sim/#irodov-91) | `tan θ_B = n   &#124;   I_N = I₀ [cos²(π / 2N)]^N → I₀ as N → ∞!` |
-| 92 | **5.188** | 5 | Quantum Optics | `JEE Adv` | [Radiation Pressure Force on a Perfectly Reflecting Sphere](https://abitnav.github.io/physics-sim/#irodov-92) | `F_absorb = F_reflect = π R² I / c   (Famous Irodov surprise!)` |
-| 93 | **6.14** | 6 | Photoelectric | `JEE Adv` | [Maximum Potential Reached by an Isolated Illuminated Metal Sphere](https://abitnav.github.io/physics-sim/#irodov-93) | `V_max = (hc/λ − φ) / e` |
-| 94 | **6.32** | 6 | Compton Effect | `Classic Trick` | [Compton Scattering Wavelength Shift & Recoil Electron Energy](https://abitnav.github.io/physics-sim/#irodov-94) | `Δλ = (h / m_e c)(1 − cos θ),   λ_C = 2.426 pm` |
-| 95 | **6.56** | 6 | Scattering | `Olympiad` | [Rutherford Hyperbolic Scattering Angle vs. Impact Parameter](https://abitnav.github.io/physics-sim/#irodov-95) | `tan(θ/2) = Z e² / (2πε₀ b T)   (for α-particle q = 2e)` |
-| 96 | **6.78** | 6 | Bohr Atom | `JEE Adv` | [Positronium vs. Hydrogen Energy Levels & Recoil Shift](https://abitnav.github.io/physics-sim/#irodov-96) | `E₁(Ps) = −6.8 eV,   a(Ps) = 2 a₀ = 1.058 Å` |
-| 97 | **6.104** | 6 | Quantum Mechanics | `JEE Adv` | [Particle in a 1D Infinite Quantum Well & Zero-Point Energy](https://abitnav.github.io/physics-sim/#irodov-97) | `E_n = n² h² / (8 m L²),   ψ_n(x) = √(2/L) sin(nπx/L)` |
-| 98 | **6.128** | 6 | Uncertainty | `Olympiad` | [Heisenberg Uncertainty Estimate of the Hydrogen Ground State](https://abitnav.github.io/physics-sim/#irodov-98) | `r_min = 4πε₀ ħ² / (m e²) = a₀,   E_min = −13.6 eV` |
-| 99 | **6.154** | 6 | Nuclear Decay | `Olympiad` | [Radioactive Parent–Daughter Decay Chain (Bateman Equation)](https://abitnav.github.io/physics-sim/#irodov-99) | `t_max = ln(λ₂ / λ₁) / (λ₂ − λ₁)` |
-| 100 | **6.182** | 6 | Nuclear Reactions | `Classic Trick` | [Threshold Kinetic Energy of an Endothermic Nuclear Reaction](https://abitnav.github.io/physics-sim/#irodov-100) | `T_th = &#124;Q&#124; (1 + m₁ / m₂)   (Non-relativistic)` |
+| 1 | **1.12** | 1 | Kinematics | `Classic Trick` | [Three Particles Chasing Along an Equilateral Triangle](https://eabhisoft.github.io/physics-sim/#irodov-1) | `t = 2a / (3v)` |
+| 2 | **1.13** | 1 | Kinematics | `Olympiad` | [Perpendicular Constant-Speed Chase Curve](https://eabhisoft.github.io/physics-sim/#irodov-2) | `r_∞ = l / 2` |
+| 3 | **1.29** | 1 | Projectile | `JEE Adv` | [Minimum Launch Speed Over a High Wall (Safety Parabola)](https://eabhisoft.github.io/physics-sim/#irodov-3) | `v_min = √[ g (h + √(s² + h²)) ]` |
+| 4 | **1.34** | 1 | Projectile | `Classic Trick` | [Elastic Bounces Down an Inclined Plane](https://eabhisoft.github.io/physics-sim/#irodov-4) | `L = 8 h sin α` |
+| 5 | **1.46** | 1 | Curvilinear | `JEE Adv` | [Radius of Curvature of a Projectile Trajectory](https://eabhisoft.github.io/physics-sim/#irodov-5) | `R_min = (v₀² cos²α) / g` |
+| 6 | **1.62** | 1 | Dynamics | `Classic Trick` | [Minimum Pulling Force on a Rough Horizontal Floor](https://eabhisoft.github.io/physics-sim/#irodov-6) | `F_min = μmg / √(1 + μ²),   α = arctan(μ)` |
+| 7 | **1.71** | 1 | Dynamics | `JEE Adv` | [Block Sliding Down a Smooth Movable Wedge](https://eabhisoft.github.io/physics-sim/#irodov-7) | `A = (m g sin α cos α) / (M + m sin²α)` |
+| 8 | **1.77** | 1 | Constraints | `Olympiad` | [Double-Pulley Constraint on an Accelerating Wedge](https://eabhisoft.github.io/physics-sim/#irodov-8) | `a_rel = g(m₂ − m₁ sin α) / (m₁ + m₂ − ...)` |
+| 9 | **1.88** | 1 | Circular Motion | `Olympiad` | [Bead on a Rotating Vertical Hoop (Pitchfork Bifurcation)](https://eabhisoft.github.io/physics-sim/#irodov-9) | `θ = 0 (ω ≤ √(g/R)),   cos θ = g/(ω²R) (ω > √(g/R))` |
+| 10 | **1.97** | 1 | Work & Energy | `Classic Trick` | [Particle Detaching From a Smooth Hemisphere](https://eabhisoft.github.io/physics-sim/#irodov-10) | `cos θ = 2/3  (θ ≈ 48.2°),   v = √(2gR / 3)` |
+| 11 | **1.115** | 1 | Work & Energy | `JEE Adv` | [Uniform Chain Slipping Off a Smooth Table](https://eabhisoft.github.io/physics-sim/#irodov-11) | `v = √[ g (l² − l₀²) / l ]` |
+| 12 | **1.148** | 1 | Work & Energy | `Olympiad` | [Chain Released Along a Smooth Hemisphere](https://eabhisoft.github.io/physics-sim/#irodov-12) | `a₀ = (gR / l) [1 − cos(l / R)]` |
+| 13 | **1.163** | 1 | Variable Mass | `Classic Trick` | [Meshchersky Equation & Tsiolkovsky Rocket Velocity](https://eabhisoft.github.io/physics-sim/#irodov-13) | `v = u ln(m₀ / m)` |
+| 14 | **1.178** | 1 | Variable Mass | `JEE Adv` | [Sand Falling Onto a Constant-Speed Conveyor Belt](https://eabhisoft.github.io/physics-sim/#irodov-14) | `F = μv,   P_motor = μv²  (50% heat loss!)` |
+| 15 | **1.196** | 1 | Collisions | `JEE Adv` | [Elastic Collision in COM Frame & Maximum Deflection Angle](https://eabhisoft.github.io/physics-sim/#irodov-15) | `sin θ_max = m₂ / m₁   (for m₁ > m₂)` |
+| 16 | **1.212** | 1 | Gravitation | `Olympiad` | [Minimum Impulse to Escape or Enter a Hohmann Transfer](https://eabhisoft.github.io/physics-sim/#irodov-16) | `Δv₁ = √(GM/r₁) · [√(2r₂/(r₁+r₂)) − 1]` |
+| 17 | **1.224** | 1 | Gravitation | `Classic Trick` | [Uniform Gravity Inside an Eccentric Spherical Cavity](https://eabhisoft.github.io/physics-sim/#irodov-17) | `g = −(4/3) π G ρ a   (Uniform everywhere inside!)` |
+| 18 | **1.236** | 1 | Gravitation | `JEE Adv` | [Gravitational Tunnel Through a Chord of Earth](https://eabhisoft.github.io/physics-sim/#irodov-18) | `T = 2π √(R / g) ≈ 84.6 min   (One-way = 42.3 min)` |
+| 19 | **1.255** | 1 | Rotation | `Classic Trick` | [The Rolling Spool / Yo-Yo Critical Pull Angle](https://eabhisoft.github.io/physics-sim/#irodov-19) | `Rolls forward if cos α > r/R, backward if cos α < r/R` |
+| 20 | **1.269** | 1 | Rotation | `Olympiad` | [Solid Cylinder Rolling on an Accelerated Plank](https://eabhisoft.github.io/physics-sim/#irodov-20) | `a_cm = a₀ / 3,   f = m a₀ / 3` |
+| 21 | **1.278** | 1 | Rotation | `Olympiad` | [Slender Rod Falling Against a Smooth Vertical Wall](https://eabhisoft.github.io/physics-sim/#irodov-21) | `cos θ = 2/3   (θ ≈ 48.2° — identical to the hemisphere!)` |
+| 22 | **1.287** | 1 | Rotation | `JEE Adv` | [Center of Percussion (Sweet Spot of a Pivoted Rod)](https://eabhisoft.github.io/physics-sim/#irodov-22) | `x = 2l / 3   from the pivot` |
+| 23 | **1.295** | 1 | Gyroscope | `Olympiad` | [Steady Precession of a Fast Spinning Gyroscope](https://eabhisoft.github.io/physics-sim/#irodov-23) | `Ω = m g l / (I ω)` |
+| 24 | **1.318** | 1 | Fluids | `JEE Adv` | [Emptying Time of a Cylindrical Tank (Torricelli)](https://eabhisoft.github.io/physics-sim/#irodov-24) | `T = (S₁ / S₂) √(2H / g)` |
+| 25 | **1.326** | 1 | Fluids | `Classic Trick` | [Paraboloid Free Surface of a Rotating Liquid](https://eabhisoft.github.io/physics-sim/#irodov-25) | `z(r) = z₀ + ω² r² / (2g)` |
+| 26 | **1.342** | 1 | Relativity | `JEE Adv` | [Relativistic Muon Survival & Length Contraction](https://eabhisoft.github.io/physics-sim/#irodov-26) | `L_lab = γ v τ₀ = v τ₀ / √(1 − v²/c²)` |
+| 27 | **1.358** | 1 | Relativity | `Olympiad` | [Relativistic Inelastic Collision & Rest Mass Creation](https://eabhisoft.github.io/physics-sim/#irodov-27) | `M = m √[ 4 + 2T / (mc²) ]` |
+| 28 | **1.258** | 1 | Rotation | `JEE Adv` | [Transition From Pure Sliding to Pure Rolling (Bowling Ball)](https://eabhisoft.github.io/physics-sim/#irodov-28) | `v_f = (5/7) v₀,   t₁ = 2v₀ / (7μg)` |
+| 29 | **1.132** | 1 | Work & Energy | `JEE Adv` | [Minimum Speed to Loop a Vertical Circle (String vs. Rod)](https://eabhisoft.github.io/physics-sim/#irodov-29) | `String: √(5gR)   &#124;   Rigid Rod: √(4gR)` |
+| 30 | **1.218** | 1 | Gravitation | `Olympiad` | [Double-Star Binary Orbit Period](https://eabhisoft.github.io/physics-sim/#irodov-30) | `T = 2π √[ d³ / G(m₁ + m₂) ]` |
+| 31 | **1.274** | 1 | Rotation | `Olympiad` | [Solid Sphere Rolling Inside a Fixed Concave Bowl](https://eabhisoft.github.io/physics-sim/#irodov-31) | `T = 2π √[ 7(R − r) / (5g) ]` |
+| 32 | **1.304** | 1 | Elasticity | `JEE Adv` | [Elongation of a Heavy Rotating Rod Under Centrifugal Tension](https://eabhisoft.github.io/physics-sim/#irodov-32) | `Δl = ρ ω² l³ / (3Y)` |
+| 33 | **2.14** | 2 | Ideal Gas | `JEE Adv` | [Isothermal Barometric Formula & Atmospheric Scale Height](https://eabhisoft.github.io/physics-sim/#irodov-33) | `P(h) = P₀ exp(−Mgh / RT)` |
+| 34 | **2.28** | 2 | First Law | `Classic Trick` | [Molar Heat Capacity of a Polytropic Process (PVⁿ = const)](https://eabhisoft.github.io/physics-sim/#irodov-34) | `C = R/(γ − 1) + R/(1 − n)   (Negative for 1 < n < γ!)` |
+| 35 | **2.45** | 2 | Thermodynamics | `Olympiad` | [Adiabatic Oscillation Frequency of a Piston (Rüchardt Experiment)](https://eabhisoft.github.io/physics-sim/#irodov-35) | `ω = S √(γ P₀ / m V₀)` |
+| 36 | **2.58** | 2 | First Law | `JEE Adv` | [Maximum Temperature Reached Along a Linear P–V Path](https://eabhisoft.github.io/physics-sim/#irodov-36) | `T_max = P₀² / (4 α R)   at V = P₀/(2α)` |
+| 37 | **2.72** | 2 | Kinetic Theory | `Classic Trick` | [Maxwell–Boltzmann Most Probable vs. RMS Speed Ratio](https://eabhisoft.github.io/physics-sim/#irodov-37) | `v_p = √(2RT/M) < ⟨v⟩ = √(8RT/πM) < v_rms = √(3RT/M)` |
+| 38 | **2.91** | 2 | Kinetic Theory | `JEE Adv` | [Mean Free Path & Effusion Rate Through a Pinhole](https://eabhisoft.github.io/physics-sim/#irodov-38) | `λ = k_B T / (√2 π d² P)` |
+| 39 | **2.114** | 2 | Heat Engines | `JEE Adv` | [Otto Cycle (Internal Combustion) Thermal Efficiency](https://eabhisoft.github.io/physics-sim/#irodov-39) | `η_Otto = 1 − 1 / r^{γ−1}` |
+| 40 | **2.129** | 2 | Entropy | `Olympiad` | [Maximum Work Extractable From Two Finite Thermal Bodies](https://eabhisoft.github.io/physics-sim/#irodov-40) | `T_f = √(T₁ T₂),   W_max = C (√T₁ − √T₂)²` |
+| 41 | **2.156** | 2 | Surface Tension | `Classic Trick` | [Coalescence of Two Soap Bubbles Under Isothermal Conditions](https://eabhisoft.github.io/physics-sim/#irodov-41) | `P₀(R³ − r₁³ − r₂³) + 4σ(R² − r₁² − r₂²) = 0` |
+| 42 | **2.174** | 2 | Surface Tension | `JEE Adv` | [Capillary Rise in a Tube of Insufficient Length](https://eabhisoft.github.io/physics-sim/#irodov-42) | `No overflow! New meniscus radius R′ = 2σ / (ρgh)` |
+| 43 | **2.198** | 2 | Real Gases | `Olympiad` | [Van der Waals Critical Constants & Critical Compressibility](https://eabhisoft.github.io/physics-sim/#irodov-43) | `V_c = 3b,  P_c = a/(27b²),  T_c = 8a/(27Rb),  Z_c = 3/8` |
+| 44 | **2.226** | 2 | Heat Transfer | `JEE Adv` | [Steady-State Temperature Profile of a Spherical Thermal Shell](https://eabhisoft.github.io/physics-sim/#irodov-44) | `Φ = 4πk r₁ r₂ (T₁ − T₂) / (r₂ − r₁)` |
+| 45 | **2.39** | 2 | First Law | `Classic Trick` | [Entropy & Work of Irreversible Free Expansion vs. Reversible Isotherm](https://eabhisoft.github.io/physics-sim/#irodov-45) | `Free: Q=W=0, ΔS = R ln 2  &#124;  Rev: Q=W=RT ln 2, ΔS = R ln 2` |
+| 46 | **2.64** | 2 | Thermodynamics | `JEE Adv` | [Heating a Gas Inside a Spring-Loaded Piston Cylinder](https://eabhisoft.github.io/physics-sim/#irodov-46) | `C = C_V + R / 2` |
+| 47 | **2.118** | 2 | Heat Engines | `Olympiad` | [Efficiency of a Triangular Cycle on a P–V Diagram](https://eabhisoft.github.io/physics-sim/#irodov-47) | `η = 8 / 21 ≈ 38.1%  (Classic HCV/Irodov trap!)` |
+| 48 | **2.244** | 2 | Radiation | `JEE Adv` | [Cooling Time & Equilibrium Temperature With Radiation Shields](https://eabhisoft.github.io/physics-sim/#irodov-48) | `Φ_N = Φ₀ / (N + 1)` |
+| 49 | **3.12** | 3 | Electrostatics | `Classic Trick` | [Maximum Axial Electric Field of a Uniformly Charged Ring](https://eabhisoft.github.io/physics-sim/#irodov-49) | `x_max = ±R / √2,   T_small = 2π √(4πε₀ m R³ / Qq)` |
+| 50 | **3.38** | 3 | Gauss Law | `Classic Trick` | [Uniform Electric Field Inside an Eccentric Charged Sphere Cavity](https://eabhisoft.github.io/physics-sim/#irodov-50) | `E = ρ a / (3ε₀)   (Strictly uniform!)` |
+| 51 | **3.55** | 3 | Conductors | `Olympiad` | [Method of Images: Point Charge Near a Grounded Conducting Plane](https://eabhisoft.github.io/physics-sim/#irodov-51) | `F = q² / (16πε₀ d²),   W_∞ = q² / (16πε₀ d)` |
+| 52 | **3.74** | 3 | Capacitors | `JEE Adv` | [Electrostatic Pull-In Force on a Dielectric Slab](https://eabhisoft.github.io/physics-sim/#irodov-52) | `F = ε₀ (ε − 1) b V² / (2d)` |
+| 53 | **3.92** | 3 | Electrostatics | `Olympiad` | [Electrostatic Self-Energy & Electrostatic Pressure of a Charged Shell](https://eabhisoft.github.io/physics-sim/#irodov-53) | `P_e = σ² / (2ε₀) = ½ ε₀ E²` |
+| 54 | **3.124** | 3 | Conductors | `Olympiad` | [Uncharged Conducting Sphere Placed in a Uniform Electric Field](https://eabhisoft.github.io/physics-sim/#irodov-54) | `σ(θ) = 3 ε₀ E₀ cos θ,   E_max = 3 E₀` |
+| 55 | **3.148** | 3 | Circuits | `Classic Trick` | [Resistance Between Adjacent Nodes of an Infinite 2D Square Grid](https://eabhisoft.github.io/physics-sim/#irodov-55) | `R_AB = r / 2   (Pure symmetry magic!)` |
+| 56 | **3.154** | 3 | Circuits | `Classic Trick` | [Infinite Resistor Ladder & the Golden Ratio](https://eabhisoft.github.io/physics-sim/#irodov-56) | `R_eq = ½ [ r₁ + √(r₁² + 4 r₁ r₂) ]  (= φr if r₁ = r₂ = r)` |
+| 57 | **3.172** | 3 | RC Circuits | `JEE Adv` | [Universal 50% Heat Dissipation in Capacitor Charging / Sharing](https://eabhisoft.github.io/physics-sim/#irodov-57) | `H = ½ [ C₁ C₂ / (C₁ + C₂) ] V₀²` |
+| 58 | **3.196** | 3 | Current & Fields | `Olympiad` | [Self-Discharge Time Constant of a Leaky Dielectric Capacitor](https://eabhisoft.github.io/physics-sim/#irodov-58) | `τ = R C = ρ ε ε₀   (Geometry-independent!)` |
+| 59 | **3.214** | 3 | Magnetism | `JEE Adv` | [Magnetic Field Uniformity of Helmholtz Coils](https://eabhisoft.github.io/physics-sim/#irodov-59) | `d = R,   B_mid = (4/5)^{3/2} (μ₀ I / R)` |
+| 60 | **3.252** | 3 | Magnetism | `Olympiad` | [Magnetic Mirror Trap & Adiabatic Invariant μ](https://eabhisoft.github.io/physics-sim/#irodov-60) | `B_reflect = B₀ / sin²α₀   (Loss cone: sin α₀ < √(B₀/B_max))` |
+| 61 | **3.274** | 3 | EM Induction | `JEE Adv` | [Conducting Rod Sliding Down Tilted Rails in a Magnetic Field](https://eabhisoft.github.io/physics-sim/#irodov-61) | `v_term = (m g R sin α) / (B² l² cos²α)` |
+| 62 | **3.298** | 3 | EM Induction | `Classic Trick` | [Faraday Homopolar Disc Generator](https://eabhisoft.github.io/physics-sim/#irodov-62) | `E = ½ B ω R²` |
+| 63 | **3.314** | 3 | EM Induction | `Olympiad` | [The Betatron 2:1 Magnetic Flux Condition](https://eabhisoft.github.io/physics-sim/#irodov-63) | `B_orbit = ½ ⟨B⟩_enclosed   (Widerøe 2:1 Condition)` |
+| 64 | **3.336** | 3 | Inductance | `JEE Adv` | [Current Division Between Two Parallel Inductors & Flux Conservation](https://eabhisoft.github.io/physics-sim/#irodov-64) | `I = −Φ_ext / L   (Total flux strictly conserved!)` |
+| 65 | **3.358** | 3 | AC & LC | `JEE Adv` | [Maximum Current & Charge in an Undamped LC Tank Circuit](https://eabhisoft.github.io/physics-sim/#irodov-65) | `I_max = V₀ √(C / L),   ω = 1 / √(LC)` |
+| 66 | **3.374** | 3 | Maxwell / Poynting | `Olympiad` | [Poynting Vector Flow Into a Joule-Heating Cylindrical Wire!](https://eabhisoft.github.io/physics-sim/#irodov-66) | `S = V I / (2π a l) radially INWARD  ⇒  ∮ S·dA = I² R!` |
+| 67 | **3.229** | 3 | Magnetism | `JEE Adv` | [Magnetic Field Inside an Off-Center Cylindrical Cavity in a Wire](https://eabhisoft.github.io/physics-sim/#irodov-67) | `B = ½ μ₀ (J × a)   (Uniform inside cavity!)` |
+| 68 | **3.344** | 3 | Inductance | `JEE Adv` | [Magnetic Energy & Inductance per Unit Length of a Coaxial Cable](https://eabhisoft.github.io/physics-sim/#irodov-68) | `L′ = (μ₀ / 2π) ln(b / a),   v = 1/√(L′C′) = c` |
+| 69 | **3.26** | 3 | Electrostatics | `JEE Adv` | [Electric Field of a Finite Uniformly Charged Rod (Perpendicular Bisector)](https://eabhisoft.github.io/physics-sim/#irodov-69) | `E = λ L / [ 2πε₀ y √(L² + y²) ]` |
+| 70 | **3.394** | 3 | EM Waves | `Olympiad` | [Displacement Current Inside a Charging Circular Parallel-Plate Capacitor](https://eabhisoft.github.io/physics-sim/#irodov-70) | `B(r < R) = μ₀ I r / (2π R²),   B(r ≥ R) = μ₀ I / (2π r)` |
+| 71 | **4.12** | 4 | SHM | `Classic Trick` | [Minimum Period of a Physical Pendulum & Center of Oscillation](https://eabhisoft.github.io/physics-sim/#irodov-71) | `l_opt = k,   T_min = 2π √(2k / g)` |
+| 72 | **4.26** | 4 | SHM | `JEE Adv` | [Oscillation of a Liquid Column Inside a U-Tube](https://eabhisoft.github.io/physics-sim/#irodov-72) | `T = 2π √[ L / (g(sin α + sin β)) ]` |
+| 73 | **4.42** | 4 | SHM | `Olympiad` | [Effective Mass of a Heavy Spring (The Famous m_s / 3 Result)](https://eabhisoft.github.io/physics-sim/#irodov-73) | `ω = √[ k / (M + m_s / 3) ]` |
+| 74 | **4.58** | 4 | Coupled SHM | `Olympiad` | [Two Identical Pendulums Coupled by a Weak Spring (Energy Beats)](https://eabhisoft.github.io/physics-sim/#irodov-74) | `t_transfer = π / (ω₂ − ω₁) ≈ (π m / k) √(g / l)` |
+| 75 | **4.74** | 4 | Damped SHM | `JEE Adv` | [Quality Factor Q & Logarithmic Decrement of a Damped Oscillator](https://eabhisoft.github.io/physics-sim/#irodov-75) | `Q = π / λ = ω₀ / (2β) ≈ 2π / (ΔE/E)_cycle` |
+| 76 | **4.92** | 4 | Forced SHM | `Olympiad` | [Displacement Resonance vs. Velocity Resonance Frequency](https://eabhisoft.github.io/physics-sim/#irodov-76) | `ω_amp = √(ω₀² − 2β²)   &#124;   ω_vel = ω_power = ω₀` |
+| 77 | **4.115** | 4 | Waves | `JEE Adv` | [Reflection & Transmission of a Pulse at a String Density Junction](https://eabhisoft.github.io/physics-sim/#irodov-77) | `r = (v₂ − v₁)/(v₂ + v₁),   t = 2v₂/(v₁ + v₂)` |
+| 78 | **4.138** | 4 | Acoustics | `JEE Adv` | [Doppler Beat Frequency From a Moving Sound Source + Wall Echo](https://eabhisoft.github.io/physics-sim/#irodov-78) | `f_beat = 2 u f₀ / (v − u)` |
+| 79 | **4.156** | 4 | Standing Waves | `Classic Trick` | [Energy Density & Energy Flow Inside a Standing Wave](https://eabhisoft.github.io/physics-sim/#irodov-79) | `u_K peaks at antinodes, u_P peaks at nodes; zero energy crosses nodes` |
+| 80 | **4.172** | 4 | Dispersion | `Olympiad` | [Phase Velocity vs. Group Velocity of Deep-Water Gravity Waves](https://eabhisoft.github.io/physics-sim/#irodov-80) | `v_g = dω/dk = ½ v_p   (Crests move 2× faster than packet!)` |
+| 81 | **4.33** | 4 | SHM | `JEE Adv` | [Two-Body Spring System & Reduced Mass Frequency](https://eabhisoft.github.io/physics-sim/#irodov-81) | `ω = √[ k(m₁ + m₂) / (m₁ m₂) ]` |
+| 82 | **4.124** | 4 | Waves | `Olympiad` | [Time for a Pulse to Climb a Heavy Hanging Rope](https://eabhisoft.github.io/physics-sim/#irodov-82) | `T = 2 √(L / g)   (Uniform pulse acceleration a = g/2!)` |
+| 83 | **5.14** | 5 | Ray Optics | `JEE Adv` | [Minimum Deviation in a Prism & Critical No-Emergence Angle](https://eabhisoft.github.io/physics-sim/#irodov-83) | `n = sin[(A + δ_m)/2] / sin(A/2),   A_max = 2 arcsin(1/n)` |
+| 84 | **5.32** | 5 | Ray Optics | `JEE Adv` | [Silvered Plano-Convex Lens Equivalent Mirror](https://eabhisoft.github.io/physics-sim/#irodov-84) | `Flat silvered: R/[2(n−1)]   &#124;   Curved silvered: R/(2n)` |
+| 85 | **5.48** | 5 | GRIN Optics | `Olympiad` | [Curved Light Ray in a Gradient-Index Medium (Mirage Equation)](https://eabhisoft.github.io/physics-sim/#irodov-85) | `y(x) = (α / 4) x²   (Exact parabolic mirage ray!)` |
+| 86 | **5.66** | 5 | Interference | `Classic Trick` | [YDSE Fringe Shift From a Thin Transparent Slab](https://eabhisoft.github.io/physics-sim/#irodov-86) | `Δy = (n − 1) t D / d,   ΔN = (n − 1) t / λ` |
+| 87 | **5.78** | 5 | Interference | `JEE Adv` | [Newton’s Rings & Why the Center Spot Is Dark](https://eabhisoft.github.io/physics-sim/#irodov-87) | `r_m(dark) = √(m λ R)   (Center dark due to π reflection shift)` |
+| 88 | **5.96** | 5 | Interference | `JEE Adv` | [Anti-Reflection Thin-Film Coating on Camera Lenses](https://eabhisoft.github.io/physics-sim/#irodov-88) | `n_f = √n_g,   t_min = λ / (4 n_f)` |
+| 89 | **5.114** | 5 | Diffraction | `JEE Adv` | [Fraunhofer Single-Slit Diffraction & Rayleigh Resolution Limit](https://eabhisoft.github.io/physics-sim/#irodov-89) | `Slit: Δθ_0 = 2λ/a   &#124;   Circular Aperture: θ_R = 1.22 λ / D` |
+| 90 | **5.134** | 5 | Diffraction | `Olympiad` | [Missing Orders in Double-Slit & Resolving Power of a Grating](https://eabhisoft.github.io/physics-sim/#irodov-90) | `Missing orders: m = p(d/a)   &#124;   Resolving Power: R = m N` |
+| 91 | **5.162** | 5 | Polarization | `Classic Trick` | [Brewster’s Angle & Malus’s Law Through N Cascaded Polarizers](https://eabhisoft.github.io/physics-sim/#irodov-91) | `tan θ_B = n   &#124;   I_N = I₀ [cos²(π / 2N)]^N → I₀ as N → ∞!` |
+| 92 | **5.188** | 5 | Quantum Optics | `JEE Adv` | [Radiation Pressure Force on a Perfectly Reflecting Sphere](https://eabhisoft.github.io/physics-sim/#irodov-92) | `F_absorb = F_reflect = π R² I / c   (Famous Irodov surprise!)` |
+| 93 | **6.14** | 6 | Photoelectric | `JEE Adv` | [Maximum Potential Reached by an Isolated Illuminated Metal Sphere](https://eabhisoft.github.io/physics-sim/#irodov-93) | `V_max = (hc/λ − φ) / e` |
+| 94 | **6.32** | 6 | Compton Effect | `Classic Trick` | [Compton Scattering Wavelength Shift & Recoil Electron Energy](https://eabhisoft.github.io/physics-sim/#irodov-94) | `Δλ = (h / m_e c)(1 − cos θ),   λ_C = 2.426 pm` |
+| 95 | **6.56** | 6 | Scattering | `Olympiad` | [Rutherford Hyperbolic Scattering Angle vs. Impact Parameter](https://eabhisoft.github.io/physics-sim/#irodov-95) | `tan(θ/2) = Z e² / (2πε₀ b T)   (for α-particle q = 2e)` |
+| 96 | **6.78** | 6 | Bohr Atom | `JEE Adv` | [Positronium vs. Hydrogen Energy Levels & Recoil Shift](https://eabhisoft.github.io/physics-sim/#irodov-96) | `E₁(Ps) = −6.8 eV,   a(Ps) = 2 a₀ = 1.058 Å` |
+| 97 | **6.104** | 6 | Quantum Mechanics | `JEE Adv` | [Particle in a 1D Infinite Quantum Well & Zero-Point Energy](https://eabhisoft.github.io/physics-sim/#irodov-97) | `E_n = n² h² / (8 m L²),   ψ_n(x) = √(2/L) sin(nπx/L)` |
+| 98 | **6.128** | 6 | Uncertainty | `Olympiad` | [Heisenberg Uncertainty Estimate of the Hydrogen Ground State](https://eabhisoft.github.io/physics-sim/#irodov-98) | `r_min = 4πε₀ ħ² / (m e²) = a₀,   E_min = −13.6 eV` |
+| 99 | **6.154** | 6 | Nuclear Decay | `Olympiad` | [Radioactive Parent–Daughter Decay Chain (Bateman Equation)](https://eabhisoft.github.io/physics-sim/#irodov-99) | `t_max = ln(λ₂ / λ₁) / (λ₂ − λ₁)` |
+| 100 | **6.182** | 6 | Nuclear Reactions | `Classic Trick` | [Threshold Kinetic Energy of an Endothermic Nuclear Reaction](https://eabhisoft.github.io/physics-sim/#irodov-100) | `T_th = &#124;Q&#124; (1 + m₁ / m₂)   (Non-relativistic)` |
 
 ---
 
 ## Part I — Physical Fundamentals of Mechanics
 
 ### #01 · Irodov 1.12 — Three Particles Chasing Along an Equilateral Triangle (`Classic Trick` · Kinematics)
-**Live Animated Visualizer:** [Open `#irodov-1` →](https://abitnav.github.io/physics-sim/#irodov-1)
+**Live Animated Visualizer:** [Open `#irodov-1` →](https://eabhisoft.github.io/physics-sim/#irodov-1)
 
 **Problem:** Three points sit at the vertices of an equilateral triangle of side a. Each moves with constant speed v, always aiming directly toward the next clockwise particle. How long until they meet?
 
@@ -129,7 +129,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `t = 2a / (3v)`
 
 ### #02 · Irodov 1.13 — Perpendicular Constant-Speed Chase Curve (`Olympiad` · Kinematics)
-**Live Animated Visualizer:** [Open `#irodov-2` →](https://abitnav.github.io/physics-sim/#irodov-2)
+**Live Animated Visualizer:** [Open `#irodov-2` →](https://eabhisoft.github.io/physics-sim/#irodov-2)
 
 **Problem:** Point A moves uniformly with velocity v along a straight line. Point B starts distance l away (perpendicularly) and always moves directly toward A at the same speed v. Find their limiting separation as t → ∞.
 
@@ -144,7 +144,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `r_∞ = l / 2`
 
 ### #03 · Irodov 1.29 — Minimum Launch Speed Over a High Wall (Safety Parabola) (`JEE Adv` · Projectile)
-**Live Animated Visualizer:** [Open `#irodov-3` →](https://abitnav.github.io/physics-sim/#irodov-3)
+**Live Animated Visualizer:** [Open `#irodov-3` →](https://eabhisoft.github.io/physics-sim/#irodov-3)
 
 **Problem:** Find the minimum speed v₀ needed to launch a projectile from the ground so it clears a vertical wall of height h at horizontal distance s, or reaches a target (s, h).
 
@@ -159,7 +159,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `v_min = √[ g (h + √(s² + h²)) ]`
 
 ### #04 · Irodov 1.34 — Elastic Bounces Down an Inclined Plane (`Classic Trick` · Projectile)
-**Live Animated Visualizer:** [Open `#irodov-4` →](https://abitnav.github.io/physics-sim/#irodov-4)
+**Live Animated Visualizer:** [Open `#irodov-4` →](https://eabhisoft.github.io/physics-sim/#irodov-4)
 
 **Problem:** A ball falls vertically from height h onto a smooth inclined plane of angle α and bounces elastically. Find the distance along the incline between the 1st and 2nd impacts.
 
@@ -174,7 +174,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `L = 8 h sin α`
 
 ### #05 · Irodov 1.46 — Radius of Curvature of a Projectile Trajectory (`JEE Adv` · Curvilinear)
-**Live Animated Visualizer:** [Open `#irodov-5` →](https://abitnav.github.io/physics-sim/#irodov-5)
+**Live Animated Visualizer:** [Open `#irodov-5` →](https://eabhisoft.github.io/physics-sim/#irodov-5)
 
 **Problem:** A particle is launched with speed v₀ at angle α to the horizontal. Find the radius of curvature R(t) of its trajectory as a function of time and its minimum value.
 
@@ -189,7 +189,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `R_min = (v₀² cos²α) / g`
 
 ### #06 · Irodov 1.62 — Minimum Pulling Force on a Rough Horizontal Floor (`Classic Trick` · Dynamics)
-**Live Animated Visualizer:** [Open `#irodov-6` →](https://abitnav.github.io/physics-sim/#irodov-6)
+**Live Animated Visualizer:** [Open `#irodov-6` →](https://eabhisoft.github.io/physics-sim/#irodov-6)
 
 **Problem:** Find the minimum force F_min needed to drag a block of mass m across a rough horizontal floor with friction coefficient μ, and the optimal pulling angle α.
 
@@ -204,7 +204,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `F_min = μmg / √(1 + μ²),   α = arctan(μ)`
 
 ### #07 · Irodov 1.71 — Block Sliding Down a Smooth Movable Wedge (`JEE Adv` · Dynamics)
-**Live Animated Visualizer:** [Open `#irodov-7` →](https://abitnav.github.io/physics-sim/#irodov-7)
+**Live Animated Visualizer:** [Open `#irodov-7` →](https://eabhisoft.github.io/physics-sim/#irodov-7)
 
 **Problem:** A block of mass m slides down a smooth wedge of mass M and angle α resting on a frictionless horizontal floor. Find the horizontal acceleration A of the wedge.
 
@@ -219,7 +219,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `A = (m g sin α cos α) / (M + m sin²α)`
 
 ### #08 · Irodov 1.77 — Double-Pulley Constraint on an Accelerating Wedge (`Olympiad` · Constraints)
-**Live Animated Visualizer:** [Open `#irodov-8` →](https://abitnav.github.io/physics-sim/#irodov-8)
+**Live Animated Visualizer:** [Open `#irodov-8` →](https://eabhisoft.github.io/physics-sim/#irodov-8)
 
 **Problem:** Two masses m₁ and m₂ are connected by an inextensible string over a pulley fixed to a smooth wedge. Relate their accelerations using virtual work / string-length invariance.
 
@@ -234,7 +234,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `a_rel = g(m₂ − m₁ sin α) / (m₁ + m₂ − ...)`
 
 ### #09 · Irodov 1.88 — Bead on a Rotating Vertical Hoop (Pitchfork Bifurcation) (`Olympiad` · Circular Motion)
-**Live Animated Visualizer:** [Open `#irodov-9` →](https://abitnav.github.io/physics-sim/#irodov-9)
+**Live Animated Visualizer:** [Open `#irodov-9` →](https://eabhisoft.github.io/physics-sim/#irodov-9)
 
 **Problem:** A smooth bead sits on a vertical circular hoop of radius R rotating about its vertical diameter at angular speed ω. Find all equilibrium angles θ and their stability.
 
@@ -249,7 +249,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `θ = 0 (ω ≤ √(g/R)),   cos θ = g/(ω²R) (ω > √(g/R))`
 
 ### #10 · Irodov 1.97 — Particle Detaching From a Smooth Hemisphere (`Classic Trick` · Work & Energy)
-**Live Animated Visualizer:** [Open `#irodov-10` →](https://abitnav.github.io/physics-sim/#irodov-10)
+**Live Animated Visualizer:** [Open `#irodov-10` →](https://eabhisoft.github.io/physics-sim/#irodov-10)
 
 **Problem:** A tiny block slides from rest at the top of a smooth fixed hemisphere of radius R. At what angle θ from the vertical does it fly off, and what is its speed?
 
@@ -264,7 +264,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `cos θ = 2/3  (θ ≈ 48.2°),   v = √(2gR / 3)`
 
 ### #11 · Irodov 1.115 — Uniform Chain Slipping Off a Smooth Table (`JEE Adv` · Work & Energy)
-**Live Animated Visualizer:** [Open `#irodov-11` →](https://abitnav.github.io/physics-sim/#irodov-11)
+**Live Animated Visualizer:** [Open `#irodov-11` →](https://eabhisoft.github.io/physics-sim/#irodov-11)
 
 **Problem:** A uniform flexible chain of length l hangs with length l₀ over the edge of a smooth horizontal table and is released from rest. Find its speed v the instant the last link leaves the table.
 
@@ -279,7 +279,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `v = √[ g (l² − l₀²) / l ]`
 
 ### #12 · Irodov 1.148 — Chain Released Along a Smooth Hemisphere (`Olympiad` · Work & Energy)
-**Live Animated Visualizer:** [Open `#irodov-12` →](https://abitnav.github.io/physics-sim/#irodov-12)
+**Live Animated Visualizer:** [Open `#irodov-12` →](https://eabhisoft.github.io/physics-sim/#irodov-12)
 
 **Problem:** A uniform flexible chain of length l (< πR/2) lies along the top arc of a smooth fixed hemisphere of radius R with one end at the apex. Find its initial tangential acceleration and speed when it slides through angle α.
 
@@ -294,7 +294,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `a₀ = (gR / l) [1 − cos(l / R)]`
 
 ### #13 · Irodov 1.163 — Meshchersky Equation & Tsiolkovsky Rocket Velocity (`Classic Trick` · Variable Mass)
-**Live Animated Visualizer:** [Open `#irodov-13` →](https://abitnav.github.io/physics-sim/#irodov-13)
+**Live Animated Visualizer:** [Open `#irodov-13` →](https://eabhisoft.github.io/physics-sim/#irodov-13)
 
 **Problem:** A rocket of initial mass m₀ ejects exhaust gas at constant relative speed u backward in free space. Find its velocity v(m) and optimal stage ratio.
 
@@ -309,7 +309,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `v = u ln(m₀ / m)`
 
 ### #14 · Irodov 1.178 — Sand Falling Onto a Constant-Speed Conveyor Belt (`JEE Adv` · Variable Mass)
-**Live Animated Visualizer:** [Open `#irodov-14` →](https://abitnav.github.io/physics-sim/#irodov-14)
+**Live Animated Visualizer:** [Open `#irodov-14` →](https://eabhisoft.github.io/physics-sim/#irodov-14)
 
 **Problem:** Sand drops vertically at steady mass rate μ = dm/dt onto a horizontal conveyor belt moving at constant speed v. Find the required horizontal motor force and power—and where half the power goes!
 
@@ -324,7 +324,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `F = μv,   P_motor = μv²  (50% heat loss!)`
 
 ### #15 · Irodov 1.196 — Elastic Collision in COM Frame & Maximum Deflection Angle (`JEE Adv` · Collisions)
-**Live Animated Visualizer:** [Open `#irodov-15` →](https://abitnav.github.io/physics-sim/#irodov-15)
+**Live Animated Visualizer:** [Open `#irodov-15` →](https://eabhisoft.github.io/physics-sim/#irodov-15)
 
 **Problem:** A particle of mass m₁ collides elastically with a stationary mass m₂ (m₁ > m₂). Find the maximum possible laboratory scattering angle θ_max of m₁.
 
@@ -339,7 +339,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `sin θ_max = m₂ / m₁   (for m₁ > m₂)`
 
 ### #16 · Irodov 1.212 — Minimum Impulse to Escape or Enter a Hohmann Transfer (`Olympiad` · Gravitation)
-**Live Animated Visualizer:** [Open `#irodov-16` →](https://abitnav.github.io/physics-sim/#irodov-16)
+**Live Animated Visualizer:** [Open `#irodov-16` →](https://eabhisoft.github.io/physics-sim/#irodov-16)
 
 **Problem:** A satellite orbits a planet in a circle of radius r₁. Find the minimum Δv boost needed to transfer elliptically to an outer circular orbit of radius r₂.
 
@@ -354,7 +354,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Δv₁ = √(GM/r₁) · [√(2r₂/(r₁+r₂)) − 1]`
 
 ### #17 · Irodov 1.224 — Uniform Gravity Inside an Eccentric Spherical Cavity (`Classic Trick` · Gravitation)
-**Live Animated Visualizer:** [Open `#irodov-17` →](https://abitnav.github.io/physics-sim/#irodov-17)
+**Live Animated Visualizer:** [Open `#irodov-17` →](https://eabhisoft.github.io/physics-sim/#irodov-17)
 
 **Problem:** Inside a uniform solid sphere of density ρ, a smaller spherical cavity is carved out with its center displaced by vector a from the sphere’s center. Find the gravitational field g inside the cavity.
 
@@ -369,7 +369,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `g = −(4/3) π G ρ a   (Uniform everywhere inside!)`
 
 ### #18 · Irodov 1.236 — Gravitational Tunnel Through a Chord of Earth (`JEE Adv` · Gravitation)
-**Live Animated Visualizer:** [Open `#irodov-18` →](https://abitnav.github.io/physics-sim/#irodov-18)
+**Live Animated Visualizer:** [Open `#irodov-18` →](https://eabhisoft.github.io/physics-sim/#irodov-18)
 
 **Problem:** A smooth straight tunnel is drilled along ANY chord of a uniform Earth of radius R. Show that a dropped mail capsule executes SHM with period independent of the chord length!
 
@@ -384,7 +384,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `T = 2π √(R / g) ≈ 84.6 min   (One-way = 42.3 min)`
 
 ### #19 · Irodov 1.255 — The Rolling Spool / Yo-Yo Critical Pull Angle (`Classic Trick` · Rotation)
-**Live Animated Visualizer:** [Open `#irodov-19` →](https://abitnav.github.io/physics-sim/#irodov-19)
+**Live Animated Visualizer:** [Open `#irodov-19` →](https://eabhisoft.github.io/physics-sim/#irodov-19)
 
 **Problem:** A spool of outer radius R and inner axle radius r rests on a rough floor. A thread wound on the underside of the axle is pulled at angle α to the horizontal. Which way does the spool roll?
 
@@ -399,7 +399,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Rolls forward if cos α > r/R, backward if cos α < r/R`
 
 ### #20 · Irodov 1.269 — Solid Cylinder Rolling on an Accelerated Plank (`Olympiad` · Rotation)
-**Live Animated Visualizer:** [Open `#irodov-20` →](https://abitnav.github.io/physics-sim/#irodov-20)
+**Live Animated Visualizer:** [Open `#irodov-20` →](https://eabhisoft.github.io/physics-sim/#irodov-20)
 
 **Problem:** A uniform solid cylinder of mass m rests on a horizontal plank pulled with constant horizontal acceleration a₀. Assuming no slipping, find the cylinder’s ground-frame acceleration a and required friction f.
 
@@ -414,7 +414,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `a_cm = a₀ / 3,   f = m a₀ / 3`
 
 ### #21 · Irodov 1.278 — Slender Rod Falling Against a Smooth Vertical Wall (`Olympiad` · Rotation)
-**Live Animated Visualizer:** [Open `#irodov-21` →](https://abitnav.github.io/physics-sim/#irodov-21)
+**Live Animated Visualizer:** [Open `#irodov-21` →](https://eabhisoft.github.io/physics-sim/#irodov-21)
 
 **Problem:** A uniform rod of length l leans vertically against a smooth wall on a smooth floor and starts tipping slightly. At what angle θ with the vertical does its top end lose contact with the wall?
 
@@ -429,7 +429,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `cos θ = 2/3   (θ ≈ 48.2° — identical to the hemisphere!)`
 
 ### #22 · Irodov 1.287 — Center of Percussion (Sweet Spot of a Pivoted Rod) (`JEE Adv` · Rotation)
-**Live Animated Visualizer:** [Open `#irodov-22` →](https://abitnav.github.io/physics-sim/#irodov-22)
+**Live Animated Visualizer:** [Open `#irodov-22` →](https://eabhisoft.github.io/physics-sim/#irodov-22)
 
 **Problem:** A uniform rod of mass M and length l hangs freely from a top pivot. Where should an impulse J strike horizontally so that the pivot feels ZERO horizontal reaction jerk?
 
@@ -444,7 +444,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `x = 2l / 3   from the pivot`
 
 ### #23 · Irodov 1.295 — Steady Precession of a Fast Spinning Gyroscope (`Olympiad` · Gyroscope)
-**Live Animated Visualizer:** [Open `#irodov-23` →](https://abitnav.github.io/physics-sim/#irodov-23)
+**Live Animated Visualizer:** [Open `#irodov-23` →](https://eabhisoft.github.io/physics-sim/#irodov-23)
 
 **Problem:** A symmetric gyroscope of moment of inertia I spins rapidly at ω around its axis, pivoted at distance l from its COM. Find its steady horizontal precession rate Ω.
 
@@ -459,7 +459,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Ω = m g l / (I ω)`
 
 ### #24 · Irodov 1.318 — Emptying Time of a Cylindrical Tank (Torricelli) (`JEE Adv` · Fluids)
-**Live Animated Visualizer:** [Open `#irodov-24` →](https://abitnav.github.io/physics-sim/#irodov-24)
+**Live Animated Visualizer:** [Open `#irodov-24` →](https://eabhisoft.github.io/physics-sim/#irodov-24)
 
 **Problem:** A cylindrical vessel of cross-section S₁ filled to height H has a small orifice of area S₂ ≪ S₁ at its bottom. Find the total time T to empty the tank completely.
 
@@ -474,7 +474,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `T = (S₁ / S₂) √(2H / g)`
 
 ### #25 · Irodov 1.326 — Paraboloid Free Surface of a Rotating Liquid (`Classic Trick` · Fluids)
-**Live Animated Visualizer:** [Open `#irodov-25` →](https://abitnav.github.io/physics-sim/#irodov-25)
+**Live Animated Visualizer:** [Open `#irodov-25` →](https://eabhisoft.github.io/physics-sim/#irodov-25)
 
 **Problem:** A cylindrical bucket of liquid rotates uniformly about its vertical axis at angular velocity ω. Find the exact shape z(r) of the liquid’s free surface.
 
@@ -489,7 +489,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `z(r) = z₀ + ω² r² / (2g)`
 
 ### #26 · Irodov 1.342 — Relativistic Muon Survival & Length Contraction (`JEE Adv` · Relativity)
-**Live Animated Visualizer:** [Open `#irodov-26` →](https://abitnav.github.io/physics-sim/#irodov-26)
+**Live Animated Visualizer:** [Open `#irodov-26` →](https://eabhisoft.github.io/physics-sim/#irodov-26)
 
 **Problem:** Cosmic-ray muons (proper lifetime τ₀ = 2.2 μs) are created 10 km up traveling at v = 0.995c. Why do they reach Earth’s surface when cτ₀ is only 660 m?
 
@@ -504,7 +504,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `L_lab = γ v τ₀ = v τ₀ / √(1 − v²/c²)`
 
 ### #27 · Irodov 1.358 — Relativistic Inelastic Collision & Rest Mass Creation (`Olympiad` · Relativity)
-**Live Animated Visualizer:** [Open `#irodov-27` →](https://abitnav.github.io/physics-sim/#irodov-27)
+**Live Animated Visualizer:** [Open `#irodov-27` →](https://eabhisoft.github.io/physics-sim/#irodov-27)
 
 **Problem:** A particle of rest mass m and kinetic energy T collides head-on and sticks to an identical stationary particle. Find the rest mass M and velocity V of the composite particle.
 
@@ -519,7 +519,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `M = m √[ 4 + 2T / (mc²) ]`
 
 ### #28 · Irodov 1.258 — Transition From Pure Sliding to Pure Rolling (Bowling Ball) (`JEE Adv` · Rotation)
-**Live Animated Visualizer:** [Open `#irodov-28` →](https://abitnav.github.io/physics-sim/#irodov-28)
+**Live Animated Visualizer:** [Open `#irodov-28` →](https://eabhisoft.github.io/physics-sim/#irodov-28)
 
 **Problem:** A uniform solid sphere of radius R is projected horizontally on a rough floor (friction μ) with initial speed v₀ and zero spin. Find the time t₁ and final speed v_f when pure rolling starts.
 
@@ -534,7 +534,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `v_f = (5/7) v₀,   t₁ = 2v₀ / (7μg)`
 
 ### #29 · Irodov 1.132 — Minimum Speed to Loop a Vertical Circle (String vs. Rod) (`JEE Adv` · Work & Energy)
-**Live Animated Visualizer:** [Open `#irodov-29` →](https://abitnav.github.io/physics-sim/#irodov-29)
+**Live Animated Visualizer:** [Open `#irodov-29` →](https://eabhisoft.github.io/physics-sim/#irodov-29)
 
 **Problem:** Compare the minimum bottom speed v_min required for a bob to complete a full vertical circle of radius R when attached to (a) a massless string vs. (b) a massless rigid rod.
 
@@ -549,7 +549,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `String: √(5gR)   |   Rigid Rod: √(4gR)`
 
 ### #30 · Irodov 1.218 — Double-Star Binary Orbit Period (`Olympiad` · Gravitation)
-**Live Animated Visualizer:** [Open `#irodov-30` →](https://abitnav.github.io/physics-sim/#irodov-30)
+**Live Animated Visualizer:** [Open `#irodov-30` →](https://eabhisoft.github.io/physics-sim/#irodov-30)
 
 **Problem:** Two stars of masses m₁ and m₂ separated by distance d orbit their common centre of mass in circles under mutual gravity. Find their orbital period T.
 
@@ -564,7 +564,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `T = 2π √[ d³ / G(m₁ + m₂) ]`
 
 ### #31 · Irodov 1.274 — Solid Sphere Rolling Inside a Fixed Concave Bowl (`Olympiad` · Rotation)
-**Live Animated Visualizer:** [Open `#irodov-31` →](https://abitnav.github.io/physics-sim/#irodov-31)
+**Live Animated Visualizer:** [Open `#irodov-31` →](https://eabhisoft.github.io/physics-sim/#irodov-31)
 
 **Problem:** A small uniform solid sphere of radius r rolls without slipping near the bottom of a large fixed spherical bowl of radius R. Find its small-oscillation period T.
 
@@ -579,7 +579,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `T = 2π √[ 7(R − r) / (5g) ]`
 
 ### #32 · Irodov 1.304 — Elongation of a Heavy Rotating Rod Under Centrifugal Tension (`JEE Adv` · Elasticity)
-**Live Animated Visualizer:** [Open `#irodov-32` →](https://abitnav.github.io/physics-sim/#irodov-32)
+**Live Animated Visualizer:** [Open `#irodov-32` →](https://eabhisoft.github.io/physics-sim/#irodov-32)
 
 **Problem:** A uniform elastic rod of length l, density ρ, and Young’s modulus Y rotates in a horizontal plane about one end at angular speed ω. Find its total elastic elongation Δl.
 
@@ -599,7 +599,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 ## Part II — Thermodynamics & Molecular Physics
 
 ### #33 · Irodov 2.14 — Isothermal Barometric Formula & Atmospheric Scale Height (`JEE Adv` · Ideal Gas)
-**Live Animated Visualizer:** [Open `#irodov-33` →](https://abitnav.github.io/physics-sim/#irodov-33)
+**Live Animated Visualizer:** [Open `#irodov-33` →](https://eabhisoft.github.io/physics-sim/#irodov-33)
 
 **Problem:** Derive the variation of atmospheric pressure P(h) with altitude h in an isothermal column of gas of molar mass M at temperature T.
 
@@ -614,7 +614,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `P(h) = P₀ exp(−Mgh / RT)`
 
 ### #34 · Irodov 2.28 — Molar Heat Capacity of a Polytropic Process (PVⁿ = const) (`Classic Trick` · First Law)
-**Live Animated Visualizer:** [Open `#irodov-34` →](https://abitnav.github.io/physics-sim/#irodov-34)
+**Live Animated Visualizer:** [Open `#irodov-34` →](https://eabhisoft.github.io/physics-sim/#irodov-34)
 
 **Problem:** An ideal gas with adiabatic index γ undergoes a polytropic process PVⁿ = const. Find its molar heat capacity C and the range of n where C is NEGATIVE!
 
@@ -629,7 +629,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `C = R/(γ − 1) + R/(1 − n)   (Negative for 1 < n < γ!)`
 
 ### #35 · Irodov 2.45 — Adiabatic Oscillation Frequency of a Piston (Rüchardt Experiment) (`Olympiad` · Thermodynamics)
-**Live Animated Visualizer:** [Open `#irodov-35` →](https://abitnav.github.io/physics-sim/#irodov-35)
+**Live Animated Visualizer:** [Open `#irodov-35` →](https://eabhisoft.github.io/physics-sim/#irodov-35)
 
 **Problem:** A frictionless piston of mass m and area S seals gas of volume V₀ and pressure P₀ inside a vertical adiabatic cylinder. Displace it slightly and find its SHM frequency ω.
 
@@ -644,7 +644,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `ω = S √(γ P₀ / m V₀)`
 
 ### #36 · Irodov 2.58 — Maximum Temperature Reached Along a Linear P–V Path (`JEE Adv` · First Law)
-**Live Animated Visualizer:** [Open `#irodov-36` →](https://abitnav.github.io/physics-sim/#irodov-36)
+**Live Animated Visualizer:** [Open `#irodov-36` →](https://eabhisoft.github.io/physics-sim/#irodov-36)
 
 **Problem:** One mole of ideal gas expands along the straight line P = P₀ − αV from V₁ to V₂. Find the maximum temperature T_max attained during the process.
 
@@ -659,7 +659,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `T_max = P₀² / (4 α R)   at V = P₀/(2α)`
 
 ### #37 · Irodov 2.72 — Maxwell–Boltzmann Most Probable vs. RMS Speed Ratio (`Classic Trick` · Kinetic Theory)
-**Live Animated Visualizer:** [Open `#irodov-37` →](https://abitnav.github.io/physics-sim/#irodov-37)
+**Live Animated Visualizer:** [Open `#irodov-37` →](https://eabhisoft.github.io/physics-sim/#irodov-37)
 
 **Problem:** From the 3D Maxwell speed distribution f(v) ∝ v² exp(−mv²/2kT), find the most probable speed v_p, mean speed ⟨v⟩, and rms speed v_rms, and the temperature at which v_p doubles.
 
@@ -674,7 +674,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `v_p = √(2RT/M) < ⟨v⟩ = √(8RT/πM) < v_rms = √(3RT/M)`
 
 ### #38 · Irodov 2.91 — Mean Free Path & Effusion Rate Through a Pinhole (`JEE Adv` · Kinetic Theory)
-**Live Animated Visualizer:** [Open `#irodov-38` →](https://abitnav.github.io/physics-sim/#irodov-38)
+**Live Animated Visualizer:** [Open `#irodov-38` →](https://eabhisoft.github.io/physics-sim/#irodov-38)
 
 **Problem:** Find the mean free path λ of gas molecules of diameter d at pressure P and temperature T, and show how λ behaves during an isothermal vs. isochoric heating process.
 
@@ -689,7 +689,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `λ = k_B T / (√2 π d² P)`
 
 ### #39 · Irodov 2.114 — Otto Cycle (Internal Combustion) Thermal Efficiency (`JEE Adv` · Heat Engines)
-**Live Animated Visualizer:** [Open `#irodov-39` →](https://abitnav.github.io/physics-sim/#irodov-39)
+**Live Animated Visualizer:** [Open `#irodov-39` →](https://eabhisoft.github.io/physics-sim/#irodov-39)
 
 **Problem:** An ideal gas engine operates on the Otto cycle: two adiabats and two isochores with compression ratio r = V_max / V_min. Derive its thermal efficiency η.
 
@@ -704,7 +704,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `η_Otto = 1 − 1 / r^{γ−1}`
 
 ### #40 · Irodov 2.129 — Maximum Work Extractable From Two Finite Thermal Bodies (`Olympiad` · Entropy)
-**Live Animated Visualizer:** [Open `#irodov-40` →](https://abitnav.github.io/physics-sim/#irodov-40)
+**Live Animated Visualizer:** [Open `#irodov-40` →](https://eabhisoft.github.io/physics-sim/#irodov-40)
 
 **Problem:** Two identical solid bodies of constant heat capacity C at initial temperatures T₁ and T₂ are used to power a reversible heat engine until they equalize. Find the final temperature T_f and maximum work W_max!
 
@@ -719,7 +719,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `T_f = √(T₁ T₂),   W_max = C (√T₁ − √T₂)²`
 
 ### #41 · Irodov 2.156 — Coalescence of Two Soap Bubbles Under Isothermal Conditions (`Classic Trick` · Surface Tension)
-**Live Animated Visualizer:** [Open `#irodov-41` →](https://abitnav.github.io/physics-sim/#irodov-41)
+**Live Animated Visualizer:** [Open `#irodov-41` →](https://eabhisoft.github.io/physics-sim/#irodov-41)
 
 **Problem:** Two soap bubbles of radii r₁ and r₂ coalesce isothermally in vacuum vs. under atmospheric pressure P₀ into a single bubble of radius R. Find R and check what happens to surface area!
 
@@ -734,7 +734,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `P₀(R³ − r₁³ − r₂³) + 4σ(R² − r₁² − r₂²) = 0`
 
 ### #42 · Irodov 2.174 — Capillary Rise in a Tube of Insufficient Length (`JEE Adv` · Surface Tension)
-**Live Animated Visualizer:** [Open `#irodov-42` →](https://abitnav.github.io/physics-sim/#irodov-42)
+**Live Animated Visualizer:** [Open `#irodov-42` →](https://eabhisoft.github.io/physics-sim/#irodov-42)
 
 **Problem:** Water rises to height H in a long capillary tube of radius r. If the tube is cut to height h < H, does water overflow like a fountain?
 
@@ -749,7 +749,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `No overflow! New meniscus radius R′ = 2σ / (ρgh)`
 
 ### #43 · Irodov 2.198 — Van der Waals Critical Constants & Critical Compressibility (`Olympiad` · Real Gases)
-**Live Animated Visualizer:** [Open `#irodov-43` →](https://abitnav.github.io/physics-sim/#irodov-43)
+**Live Animated Visualizer:** [Open `#irodov-43` →](https://eabhisoft.github.io/physics-sim/#irodov-43)
 
 **Problem:** For a Van der Waals gas (P + a/V²)(V − b) = RT, find the critical point (P_c, V_c, T_c) and show that P_c V_c / (RT_c) = 3/8 universally!
 
@@ -764,7 +764,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `V_c = 3b,  P_c = a/(27b²),  T_c = 8a/(27Rb),  Z_c = 3/8`
 
 ### #44 · Irodov 2.226 — Steady-State Temperature Profile of a Spherical Thermal Shell (`JEE Adv` · Heat Transfer)
-**Live Animated Visualizer:** [Open `#irodov-44` →](https://abitnav.github.io/physics-sim/#irodov-44)
+**Live Animated Visualizer:** [Open `#irodov-44` →](https://eabhisoft.github.io/physics-sim/#irodov-44)
 
 **Problem:** A hollow spherical shell of inner radius r₁ (at T₁) and outer radius r₂ (at T₂) has thermal conductivity k. Find the steady heat flux Φ and temperature T(r).
 
@@ -779,7 +779,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Φ = 4πk r₁ r₂ (T₁ − T₂) / (r₂ − r₁)`
 
 ### #45 · Irodov 2.39 — Entropy & Work of Irreversible Free Expansion vs. Reversible Isotherm (`Classic Trick` · First Law)
-**Live Animated Visualizer:** [Open `#irodov-45` →](https://abitnav.github.io/physics-sim/#irodov-45)
+**Live Animated Visualizer:** [Open `#irodov-45` →](https://eabhisoft.github.io/physics-sim/#irodov-45)
 
 **Problem:** One mole of ideal gas doubles its volume (V → 2V) first via adiabatic free expansion into vacuum, and second via a reversible isotherm. Compare Q, W, ΔU, and ΔS.
 
@@ -794,7 +794,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Free: Q=W=0, ΔS = R ln 2  |  Rev: Q=W=RT ln 2, ΔS = R ln 2`
 
 ### #46 · Irodov 2.64 — Heating a Gas Inside a Spring-Loaded Piston Cylinder (`JEE Adv` · Thermodynamics)
-**Live Animated Visualizer:** [Open `#irodov-46` →](https://abitnav.github.io/physics-sim/#irodov-46)
+**Live Animated Visualizer:** [Open `#irodov-46` →](https://eabhisoft.github.io/physics-sim/#irodov-46)
 
 **Problem:** An ideal gas is trapped beneath a piston connected to a Hookean spring (k) whose natural length coincides with V = 0. Find the molar heat capacity C during slow heating.
 
@@ -809,7 +809,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `C = C_V + R / 2`
 
 ### #47 · Irodov 2.118 — Efficiency of a Triangular Cycle on a P–V Diagram (`Olympiad` · Heat Engines)
-**Live Animated Visualizer:** [Open `#irodov-47` →](https://abitnav.github.io/physics-sim/#irodov-47)
+**Live Animated Visualizer:** [Open `#irodov-47` →](https://eabhisoft.github.io/physics-sim/#irodov-47)
 
 **Problem:** An ideal monatomic gas runs a clockwise triangular cycle connecting (P₀, V₀) → (3P₀, V₀) → (P₀, 3V₀) → (P₀, V₀). Find its exact efficiency η.
 
@@ -824,7 +824,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `η = 8 / 21 ≈ 38.1%  (Classic HCV/Irodov trap!)`
 
 ### #48 · Irodov 2.244 — Cooling Time & Equilibrium Temperature With Radiation Shields (`JEE Adv` · Radiation)
-**Live Animated Visualizer:** [Open `#irodov-48` →](https://abitnav.github.io/physics-sim/#irodov-48)
+**Live Animated Visualizer:** [Open `#irodov-48` →](https://eabhisoft.github.io/physics-sim/#irodov-48)
 
 **Problem:** Two large parallel blackbody plates at T₁ and T₂ exchange radiant heat. Insert N identical thin black radiation shields between them. By what factor does heat flux drop?
 
@@ -844,7 +844,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 ## Part III — Electrodynamics
 
 ### #49 · Irodov 3.12 — Maximum Axial Electric Field of a Uniformly Charged Ring (`Classic Trick` · Electrostatics)
-**Live Animated Visualizer:** [Open `#irodov-49` →](https://abitnav.github.io/physics-sim/#irodov-49)
+**Live Animated Visualizer:** [Open `#irodov-49` →](https://eabhisoft.github.io/physics-sim/#irodov-49)
 
 **Problem:** A thin ring of radius R carries total charge Q. Find the axial distance x where E(x) is maximum and the SHM period of a small opposite charge −q released near the center.
 
@@ -859,7 +859,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `x_max = ±R / √2,   T_small = 2π √(4πε₀ m R³ / Qq)`
 
 ### #50 · Irodov 3.38 — Uniform Electric Field Inside an Eccentric Charged Sphere Cavity (`Classic Trick` · Gauss Law)
-**Live Animated Visualizer:** [Open `#irodov-50` →](https://abitnav.github.io/physics-sim/#irodov-50)
+**Live Animated Visualizer:** [Open `#irodov-50` →](https://eabhisoft.github.io/physics-sim/#irodov-50)
 
 **Problem:** A sphere of uniform volume charge density ρ has a spherical cavity offset by vector a from its center. Find the electric field E inside the cavity.
 
@@ -874,7 +874,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `E = ρ a / (3ε₀)   (Strictly uniform!)`
 
 ### #51 · Irodov 3.55 — Method of Images: Point Charge Near a Grounded Conducting Plane (`Olympiad` · Conductors)
-**Live Animated Visualizer:** [Open `#irodov-51` →](https://abitnav.github.io/physics-sim/#irodov-51)
+**Live Animated Visualizer:** [Open `#irodov-51` →](https://eabhisoft.github.io/physics-sim/#irodov-51)
 
 **Problem:** A point charge +q is held at distance d above an infinite grounded conducting plane. Find the attractive force on q, induced surface charge density σ(r), and work to pull q to infinity.
 
@@ -889,7 +889,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `F = q² / (16πε₀ d²),   W_∞ = q² / (16πε₀ d)`
 
 ### #52 · Irodov 3.74 — Electrostatic Pull-In Force on a Dielectric Slab (`JEE Adv` · Capacitors)
-**Live Animated Visualizer:** [Open `#irodov-52` →](https://abitnav.github.io/physics-sim/#irodov-52)
+**Live Animated Visualizer:** [Open `#irodov-52` →](https://eabhisoft.github.io/physics-sim/#irodov-52)
 
 **Problem:** A dielectric slab (permittivity ε, thickness d, width b) is partially inserted into a parallel-plate capacitor kept at constant voltage V. Find the inward force F sucking the slab in.
 
@@ -904,7 +904,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `F = ε₀ (ε − 1) b V² / (2d)`
 
 ### #53 · Irodov 3.92 — Electrostatic Self-Energy & Electrostatic Pressure of a Charged Shell (`Olympiad` · Electrostatics)
-**Live Animated Visualizer:** [Open `#irodov-53` →](https://abitnav.github.io/physics-sim/#irodov-53)
+**Live Animated Visualizer:** [Open `#irodov-53` →](https://eabhisoft.github.io/physics-sim/#irodov-53)
 
 **Problem:** A conducting soap bubble of radius R carries charge Q. Find the outward electrostatic pressure P_e tending to burst the shell.
 
@@ -919,7 +919,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `P_e = σ² / (2ε₀) = ½ ε₀ E²`
 
 ### #54 · Irodov 3.124 — Uncharged Conducting Sphere Placed in a Uniform Electric Field (`Olympiad` · Conductors)
-**Live Animated Visualizer:** [Open `#irodov-54` →](https://abitnav.github.io/physics-sim/#irodov-54)
+**Live Animated Visualizer:** [Open `#irodov-54` →](https://eabhisoft.github.io/physics-sim/#irodov-54)
 
 **Problem:** An uncharged conducting sphere of radius R is placed in an initially uniform field E₀. Find the induced surface charge density σ(θ) and the maximum field on the sphere.
 
@@ -934,7 +934,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `σ(θ) = 3 ε₀ E₀ cos θ,   E_max = 3 E₀`
 
 ### #55 · Irodov 3.148 — Resistance Between Adjacent Nodes of an Infinite 2D Square Grid (`Classic Trick` · Circuits)
-**Live Animated Visualizer:** [Open `#irodov-55` →](https://abitnav.github.io/physics-sim/#irodov-55)
+**Live Animated Visualizer:** [Open `#irodov-55` →](https://eabhisoft.github.io/physics-sim/#irodov-55)
 
 **Problem:** An infinite 2D square wire grid has identical resistors r along every edge. Find the exact equivalent resistance R_AB between two adjacent grid nodes A and B.
 
@@ -949,7 +949,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `R_AB = r / 2   (Pure symmetry magic!)`
 
 ### #56 · Irodov 3.154 — Infinite Resistor Ladder & the Golden Ratio (`Classic Trick` · Circuits)
-**Live Animated Visualizer:** [Open `#irodov-56` →](https://abitnav.github.io/physics-sim/#irodov-56)
+**Live Animated Visualizer:** [Open `#irodov-56` →](https://eabhisoft.github.io/physics-sim/#irodov-56)
 
 **Problem:** Find the input resistance R_eq of an infinite ladder network built from repeating L-sections of series resistor r₁ and shunt resistor r₂ (with r₁ = r₂ = r).
 
@@ -964,7 +964,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `R_eq = ½ [ r₁ + √(r₁² + 4 r₁ r₂) ]  (= φr if r₁ = r₂ = r)`
 
 ### #57 · Irodov 3.172 — Universal 50% Heat Dissipation in Capacitor Charging / Sharing (`JEE Adv` · RC Circuits)
-**Live Animated Visualizer:** [Open `#irodov-57` →](https://abitnav.github.io/physics-sim/#irodov-57)
+**Live Animated Visualizer:** [Open `#irodov-57` →](https://eabhisoft.github.io/physics-sim/#irodov-57)
 
 **Problem:** Two capacitors C₁ (charged to V₀) and C₂ (uncharged) are connected through a resistor R. Find the total heat dissipated in R.
 
@@ -979,7 +979,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `H = ½ [ C₁ C₂ / (C₁ + C₂) ] V₀²`
 
 ### #58 · Irodov 3.196 — Self-Discharge Time Constant of a Leaky Dielectric Capacitor (`Olympiad` · Current & Fields)
-**Live Animated Visualizer:** [Open `#irodov-58` →](https://abitnav.github.io/physics-sim/#irodov-58)
+**Live Animated Visualizer:** [Open `#irodov-58` →](https://eabhisoft.github.io/physics-sim/#irodov-58)
 
 **Problem:** A capacitor of arbitrary geometry is filled with a slightly conducting homogeneous medium (permittivity ε, resistivity ρ). Find its self-discharge time constant τ.
 
@@ -994,7 +994,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `τ = R C = ρ ε ε₀   (Geometry-independent!)`
 
 ### #59 · Irodov 3.214 — Magnetic Field Uniformity of Helmholtz Coils (`JEE Adv` · Magnetism)
-**Live Animated Visualizer:** [Open `#irodov-59` →](https://abitnav.github.io/physics-sim/#irodov-59)
+**Live Animated Visualizer:** [Open `#irodov-59` →](https://eabhisoft.github.io/physics-sim/#irodov-59)
 
 **Problem:** Two identical circular coils of radius R carrying equal co-directional currents I are placed coaxially at separation d. Find the separation d that produces the flattest possible magnetic field at the midpoint.
 
@@ -1009,7 +1009,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `d = R,   B_mid = (4/5)^{3/2} (μ₀ I / R)`
 
 ### #60 · Irodov 3.252 — Magnetic Mirror Trap & Adiabatic Invariant μ (`Olympiad` · Magnetism)
-**Live Animated Visualizer:** [Open `#irodov-60` →](https://abitnav.github.io/physics-sim/#irodov-60)
+**Live Animated Visualizer:** [Open `#irodov-60` →](https://eabhisoft.github.io/physics-sim/#irodov-60)
 
 **Problem:** A charged particle spirals into a converging magnetic field B(z) with pitch angle α₀ where B = B₀. At what field strength B_max does the particle reflect back?
 
@@ -1024,7 +1024,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `B_reflect = B₀ / sin²α₀   (Loss cone: sin α₀ < √(B₀/B_max))`
 
 ### #61 · Irodov 3.274 — Conducting Rod Sliding Down Tilted Rails in a Magnetic Field (`JEE Adv` · EM Induction)
-**Live Animated Visualizer:** [Open `#irodov-61` →](https://abitnav.github.io/physics-sim/#irodov-61)
+**Live Animated Visualizer:** [Open `#irodov-61` →](https://eabhisoft.github.io/physics-sim/#irodov-61)
 
 **Problem:** A rod of mass m and length l slides smoothly down parallel rails inclined at α (shorted via resistor R) inside a vertical uniform magnetic field B. Find its terminal speed v_term.
 
@@ -1039,7 +1039,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `v_term = (m g R sin α) / (B² l² cos²α)`
 
 ### #62 · Irodov 3.298 — Faraday Homopolar Disc Generator (`Classic Trick` · EM Induction)
-**Live Animated Visualizer:** [Open `#irodov-62` →](https://abitnav.github.io/physics-sim/#irodov-62)
+**Live Animated Visualizer:** [Open `#irodov-62` →](https://eabhisoft.github.io/physics-sim/#irodov-62)
 
 **Problem:** A copper disc of radius R rotates at constant angular speed ω in a uniform axial magnetic field B. Find the EMF induced between the axle and the rim.
 
@@ -1054,7 +1054,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `E = ½ B ω R²`
 
 ### #63 · Irodov 3.314 — The Betatron 2:1 Magnetic Flux Condition (`Olympiad` · EM Induction)
-**Live Animated Visualizer:** [Open `#irodov-63` →](https://abitnav.github.io/physics-sim/#irodov-63)
+**Live Animated Visualizer:** [Open `#irodov-63` →](https://eabhisoft.github.io/physics-sim/#irodov-63)
 
 **Problem:** In a Betatron electron accelerator, a rising axisymmetric magnetic field both accelerates electrons tangentially (Faraday’s Law) and holds them on a FIXED circular radius R. What condition links B(R) to the average field ⟨B⟩ inside the orbit?
 
@@ -1069,7 +1069,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `B_orbit = ½ ⟨B⟩_enclosed   (Widerøe 2:1 Condition)`
 
 ### #64 · Irodov 3.336 — Current Division Between Two Parallel Inductors & Flux Conservation (`JEE Adv` · Inductance)
-**Live Animated Visualizer:** [Open `#irodov-64` →](https://abitnav.github.io/physics-sim/#irodov-64)
+**Live Animated Visualizer:** [Open `#irodov-64` →](https://eabhisoft.github.io/physics-sim/#irodov-64)
 
 **Problem:** A superconducting loop (R = 0) of self-inductance L carries zero initial current when an external magnetic flux Φ_ext is turned on. Find the induced persistent current I.
 
@@ -1084,7 +1084,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `I = −Φ_ext / L   (Total flux strictly conserved!)`
 
 ### #65 · Irodov 3.358 — Maximum Current & Charge in an Undamped LC Tank Circuit (`JEE Adv` · AC & LC)
-**Live Animated Visualizer:** [Open `#irodov-65` →](https://abitnav.github.io/physics-sim/#irodov-65)
+**Live Animated Visualizer:** [Open `#irodov-65` →](https://eabhisoft.github.io/physics-sim/#irodov-65)
 
 **Problem:** A capacitor C charged to V₀ is switched across an ideal inductor L. Find the peak current I_max and show how energy oscillates between E-field and B-field.
 
@@ -1099,7 +1099,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `I_max = V₀ √(C / L),   ω = 1 / √(LC)`
 
 ### #66 · Irodov 3.374 — Poynting Vector Flow Into a Joule-Heating Cylindrical Wire! (`Olympiad` · Maxwell / Poynting)
-**Live Animated Visualizer:** [Open `#irodov-66` →](https://abitnav.github.io/physics-sim/#irodov-66)
+**Live Animated Visualizer:** [Open `#irodov-66` →](https://eabhisoft.github.io/physics-sim/#irodov-66)
 
 **Problem:** A long cylindrical wire of radius a and resistance R carries steady DC current I. Compute the Poynting vector S = (E × B)/μ₀ at the wire surface and show where the Joule heat I²R actually enters from!
 
@@ -1114,7 +1114,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `S = V I / (2π a l) radially INWARD  ⇒  ∮ S·dA = I² R!`
 
 ### #67 · Irodov 3.229 — Magnetic Field Inside an Off-Center Cylindrical Cavity in a Wire (`JEE Adv` · Magnetism)
-**Live Animated Visualizer:** [Open `#irodov-67` →](https://abitnav.github.io/physics-sim/#irodov-67)
+**Live Animated Visualizer:** [Open `#irodov-67` →](https://eabhisoft.github.io/physics-sim/#irodov-67)
 
 **Problem:** A long cylindrical conductor of uniform current density J has a cylindrical hole parallel to its axis shifted by vector a. Find B inside the hole.
 
@@ -1129,7 +1129,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `B = ½ μ₀ (J × a)   (Uniform inside cavity!)`
 
 ### #68 · Irodov 3.344 — Magnetic Energy & Inductance per Unit Length of a Coaxial Cable (`JEE Adv` · Inductance)
-**Live Animated Visualizer:** [Open `#irodov-68` →](https://abitnav.github.io/physics-sim/#irodov-68)
+**Live Animated Visualizer:** [Open `#irodov-68` →](https://eabhisoft.github.io/physics-sim/#irodov-68)
 
 **Problem:** Find the self-inductance per unit length L′ of a coaxial cable with inner conductor radius a and outer sheath radius b.
 
@@ -1144,7 +1144,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `L′ = (μ₀ / 2π) ln(b / a),   v = 1/√(L′C′) = c`
 
 ### #69 · Irodov 3.26 — Electric Field of a Finite Uniformly Charged Rod (Perpendicular Bisector) (`JEE Adv` · Electrostatics)
-**Live Animated Visualizer:** [Open `#irodov-69` →](https://abitnav.github.io/physics-sim/#irodov-69)
+**Live Animated Visualizer:** [Open `#irodov-69` →](https://eabhisoft.github.io/physics-sim/#irodov-69)
 
 **Problem:** A thin rod of length 2L carries uniform charge density λ. Find E at distance y along its perpendicular bisector and check both limits (y ≪ L and y ≫ L).
 
@@ -1159,7 +1159,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `E = λ L / [ 2πε₀ y √(L² + y²) ]`
 
 ### #70 · Irodov 3.394 — Displacement Current Inside a Charging Circular Parallel-Plate Capacitor (`Olympiad` · EM Waves)
-**Live Animated Visualizer:** [Open `#irodov-70` →](https://abitnav.github.io/physics-sim/#irodov-70)
+**Live Animated Visualizer:** [Open `#irodov-70` →](https://eabhisoft.github.io/physics-sim/#irodov-70)
 
 **Problem:** A circular parallel-plate capacitor of radius R is charged by steady current I. Find the magnetic field B(r) inside the gap for r < R and r > R.
 
@@ -1179,7 +1179,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 ## Part IV — Oscillations & Waves
 
 ### #71 · Irodov 4.12 — Minimum Period of a Physical Pendulum & Center of Oscillation (`Classic Trick` · SHM)
-**Live Animated Visualizer:** [Open `#irodov-71` →](https://abitnav.github.io/physics-sim/#irodov-71)
+**Live Animated Visualizer:** [Open `#irodov-71` →](https://eabhisoft.github.io/physics-sim/#irodov-71)
 
 **Problem:** A rigid body of radius of gyration k about its COM is pivoted at distance l from its COM. Find the pivot distance l that minimizes its small-oscillation period T.
 
@@ -1194,7 +1194,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `l_opt = k,   T_min = 2π √(2k / g)`
 
 ### #72 · Irodov 4.26 — Oscillation of a Liquid Column Inside a U-Tube (`JEE Adv` · SHM)
-**Live Animated Visualizer:** [Open `#irodov-72` →](https://abitnav.github.io/physics-sim/#irodov-72)
+**Live Animated Visualizer:** [Open `#irodov-72` →](https://eabhisoft.github.io/physics-sim/#irodov-72)
 
 **Problem:** A liquid column of total length L sits inside a uniform U-tube (arms inclined at angles α and β to the horizontal). Find its small-oscillation period T.
 
@@ -1209,7 +1209,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `T = 2π √[ L / (g(sin α + sin β)) ]`
 
 ### #73 · Irodov 4.42 — Effective Mass of a Heavy Spring (The Famous m_s / 3 Result) (`Olympiad` · SHM)
-**Live Animated Visualizer:** [Open `#irodov-73` →](https://abitnav.github.io/physics-sim/#irodov-73)
+**Live Animated Visualizer:** [Open `#irodov-73` →](https://eabhisoft.github.io/physics-sim/#irodov-73)
 
 **Problem:** A block of mass M hangs from a uniform spring of stiffness k and NON-NEGLIGIBLE mass m_s. Find its fundamental oscillation frequency ω using the Rayleigh energy method.
 
@@ -1224,7 +1224,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `ω = √[ k / (M + m_s / 3) ]`
 
 ### #74 · Irodov 4.58 — Two Identical Pendulums Coupled by a Weak Spring (Energy Beats) (`Olympiad` · Coupled SHM)
-**Live Animated Visualizer:** [Open `#irodov-74` →](https://abitnav.github.io/physics-sim/#irodov-74)
+**Live Animated Visualizer:** [Open `#irodov-74` →](https://eabhisoft.github.io/physics-sim/#irodov-74)
 
 **Problem:** Two identical pendulums (m, l) are connected by a weak horizontal spring (k). Displace Pendulum 1 alone and release. Find the beat time T_beat for 100% of its energy to transfer to Pendulum 2.
 
@@ -1239,7 +1239,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `t_transfer = π / (ω₂ − ω₁) ≈ (π m / k) √(g / l)`
 
 ### #75 · Irodov 4.74 — Quality Factor Q & Logarithmic Decrement of a Damped Oscillator (`JEE Adv` · Damped SHM)
-**Live Animated Visualizer:** [Open `#irodov-75` →](https://abitnav.github.io/physics-sim/#irodov-75)
+**Live Animated Visualizer:** [Open `#irodov-75` →](https://eabhisoft.github.io/physics-sim/#irodov-75)
 
 **Problem:** A damped harmonic oscillator loses a fraction η of its mechanical energy per cycle. Relate its logarithmic decrement λ = βT to its Quality Factor Q.
 
@@ -1254,7 +1254,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Q = π / λ = ω₀ / (2β) ≈ 2π / (ΔE/E)_cycle`
 
 ### #76 · Irodov 4.92 — Displacement Resonance vs. Velocity Resonance Frequency (`Olympiad` · Forced SHM)
-**Live Animated Visualizer:** [Open `#irodov-76` →](https://abitnav.github.io/physics-sim/#irodov-76)
+**Live Animated Visualizer:** [Open `#irodov-76` →](https://eabhisoft.github.io/physics-sim/#irodov-76)
 
 **Problem:** A damped oscillator (natural ω₀, damping β) is driven by F₀ cos(ωt). Show that amplitude resonance occurs BELOW ω₀ while velocity (and power!) resonance occurs EXACTLY at ω₀!
 
@@ -1269,7 +1269,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `ω_amp = √(ω₀² − 2β²)   |   ω_vel = ω_power = ω₀`
 
 ### #77 · Irodov 4.115 — Reflection & Transmission of a Pulse at a String Density Junction (`JEE Adv` · Waves)
-**Live Animated Visualizer:** [Open `#irodov-77` →](https://abitnav.github.io/physics-sim/#irodov-77)
+**Live Animated Visualizer:** [Open `#irodov-77` →](https://eabhisoft.github.io/physics-sim/#irodov-77)
 
 **Problem:** A wave pulse travels on a string of linear density μ₁ (speed v₁) into a joined string of density μ₂ (speed v₂) under identical tension T. Find reflection and transmission amplitude ratios.
 
@@ -1284,7 +1284,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `r = (v₂ − v₁)/(v₂ + v₁),   t = 2v₂/(v₁ + v₂)`
 
 ### #78 · Irodov 4.138 — Doppler Beat Frequency From a Moving Sound Source + Wall Echo (`JEE Adv` · Acoustics)
-**Live Animated Visualizer:** [Open `#irodov-78` →](https://abitnav.github.io/physics-sim/#irodov-78)
+**Live Animated Visualizer:** [Open `#irodov-78` →](https://eabhisoft.github.io/physics-sim/#irodov-78)
 
 **Problem:** A siren of frequency f₀ moves toward a stationary cliff at speed u (speed of sound v). Find the beat frequency heard by an observer sitting on the moving siren!
 
@@ -1299,7 +1299,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `f_beat = 2 u f₀ / (v − u)`
 
 ### #79 · Irodov 4.156 — Energy Density & Energy Flow Inside a Standing Wave (`Classic Trick` · Standing Waves)
-**Live Animated Visualizer:** [Open `#irodov-79` →](https://abitnav.github.io/physics-sim/#irodov-79)
+**Live Animated Visualizer:** [Open `#irodov-79` →](https://eabhisoft.github.io/physics-sim/#irodov-79)
 
 **Problem:** In a standing wave y = A sin(kx) cos(ωt), where is the kinetic energy concentrated, where is the elastic potential energy concentrated, and does energy flow across nodes?
 
@@ -1314,7 +1314,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `u_K peaks at antinodes, u_P peaks at nodes; zero energy crosses nodes`
 
 ### #80 · Irodov 4.172 — Phase Velocity vs. Group Velocity of Deep-Water Gravity Waves (`Olympiad` · Dispersion)
-**Live Animated Visualizer:** [Open `#irodov-80` →](https://abitnav.github.io/physics-sim/#irodov-80)
+**Live Animated Visualizer:** [Open `#irodov-80` →](https://eabhisoft.github.io/physics-sim/#irodov-80)
 
 **Problem:** Deep-water ocean waves obey the dispersion relation ω = √(gk). Show that wave crests race ahead at TWICE the speed of the wave packet envelope!
 
@@ -1329,7 +1329,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `v_g = dω/dk = ½ v_p   (Crests move 2× faster than packet!)`
 
 ### #81 · Irodov 4.33 — Two-Body Spring System & Reduced Mass Frequency (`JEE Adv` · SHM)
-**Live Animated Visualizer:** [Open `#irodov-81` →](https://abitnav.github.io/physics-sim/#irodov-81)
+**Live Animated Visualizer:** [Open `#irodov-81` →](https://eabhisoft.github.io/physics-sim/#irodov-81)
 
 **Problem:** Two masses m₁ and m₂ on a smooth horizontal floor are joined by a spring of stiffness k. Find their natural oscillation frequency ω.
 
@@ -1344,7 +1344,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `ω = √[ k(m₁ + m₂) / (m₁ m₂) ]`
 
 ### #82 · Irodov 4.124 — Time for a Pulse to Climb a Heavy Hanging Rope (`Olympiad` · Waves)
-**Live Animated Visualizer:** [Open `#irodov-82` →](https://abitnav.github.io/physics-sim/#irodov-82)
+**Live Animated Visualizer:** [Open `#irodov-82` →](https://eabhisoft.github.io/physics-sim/#irodov-82)
 
 **Problem:** A uniform heavy rope of length L hangs vertically from a ceiling. A transverse flick is sent up from the bottom end. How long does it take to reach the ceiling?
 
@@ -1364,7 +1364,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 ## Part V — Optics
 
 ### #83 · Irodov 5.14 — Minimum Deviation in a Prism & Critical No-Emergence Angle (`JEE Adv` · Ray Optics)
-**Live Animated Visualizer:** [Open `#irodov-83` →](https://abitnav.github.io/physics-sim/#irodov-83)
+**Live Animated Visualizer:** [Open `#irodov-83` →](https://eabhisoft.github.io/physics-sim/#irodov-83)
 
 **Problem:** A ray passes through a glass prism of apex angle A and index n. Derive the minimum deviation angle δ_m and the maximum apex angle A_max for any ray to emerge.
 
@@ -1379,7 +1379,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `n = sin[(A + δ_m)/2] / sin(A/2),   A_max = 2 arcsin(1/n)`
 
 ### #84 · Irodov 5.32 — Silvered Plano-Convex Lens Equivalent Mirror (`JEE Adv` · Ray Optics)
-**Live Animated Visualizer:** [Open `#irodov-84` →](https://abitnav.github.io/physics-sim/#irodov-84)
+**Live Animated Visualizer:** [Open `#irodov-84` →](https://eabhisoft.github.io/physics-sim/#irodov-84)
 
 **Problem:** A plano-convex glass lens (index n, curved radius R) is silvered on (a) its flat face vs. (b) its curved face. Find its equivalent focal length f_eq in each case.
 
@@ -1394,7 +1394,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Flat silvered: R/[2(n−1)]   |   Curved silvered: R/(2n)`
 
 ### #85 · Irodov 5.48 — Curved Light Ray in a Gradient-Index Medium (Mirage Equation) (`Olympiad` · GRIN Optics)
-**Live Animated Visualizer:** [Open `#irodov-85` →](https://abitnav.github.io/physics-sim/#irodov-85)
+**Live Animated Visualizer:** [Open `#irodov-85` →](https://eabhisoft.github.io/physics-sim/#irodov-85)
 
 **Problem:** Light enters horizontally into a stratified atmosphere whose refractive index increases with height as n(y) = n₀ √(1 + αy). Find the exact trajectory y(x) of the ray!
 
@@ -1409,7 +1409,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `y(x) = (α / 4) x²   (Exact parabolic mirage ray!)`
 
 ### #86 · Irodov 5.66 — YDSE Fringe Shift From a Thin Transparent Slab (`Classic Trick` · Interference)
-**Live Animated Visualizer:** [Open `#irodov-86` →](https://abitnav.github.io/physics-sim/#irodov-86)
+**Live Animated Visualizer:** [Open `#irodov-86` →](https://eabhisoft.github.io/physics-sim/#irodov-86)
 
 **Problem:** A thin glass sheet of thickness t and refractive index n is placed over one slit in Young’s Double Slit Experiment. How far does the entire fringe pattern shift?
 
@@ -1424,7 +1424,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Δy = (n − 1) t D / d,   ΔN = (n − 1) t / λ`
 
 ### #87 · Irodov 5.78 — Newton’s Rings & Why the Center Spot Is Dark (`JEE Adv` · Interference)
-**Live Animated Visualizer:** [Open `#irodov-87` →](https://abitnav.github.io/physics-sim/#irodov-87)
+**Live Animated Visualizer:** [Open `#irodov-87` →](https://eabhisoft.github.io/physics-sim/#irodov-87)
 
 **Problem:** A plano-convex lens of large radius R rests on a flat glass plate under monochromatic light λ. Find the radii r_m of the dark rings and explain why the contact center is dark!
 
@@ -1439,7 +1439,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `r_m(dark) = √(m λ R)   (Center dark due to π reflection shift)`
 
 ### #88 · Irodov 5.96 — Anti-Reflection Thin-Film Coating on Camera Lenses (`JEE Adv` · Interference)
-**Live Animated Visualizer:** [Open `#irodov-88` →](https://abitnav.github.io/physics-sim/#irodov-88)
+**Live Animated Visualizer:** [Open `#irodov-88` →](https://eabhisoft.github.io/physics-sim/#irodov-88)
 
 **Problem:** Find the minimum thickness t and optimal refractive index n_f of a thin film coated on glass (n_g = 1.5) to cancel reflection of wavelength λ completely.
 
@@ -1454,7 +1454,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `n_f = √n_g,   t_min = λ / (4 n_f)`
 
 ### #89 · Irodov 5.114 — Fraunhofer Single-Slit Diffraction & Rayleigh Resolution Limit (`JEE Adv` · Diffraction)
-**Live Animated Visualizer:** [Open `#irodov-89` →](https://abitnav.github.io/physics-sim/#irodov-89)
+**Live Animated Visualizer:** [Open `#irodov-89` →](https://eabhisoft.github.io/physics-sim/#irodov-89)
 
 **Problem:** Explain why the central diffraction maximum is TWICE as wide as every secondary maximum, and state the Rayleigh angular resolution of a circular telescope aperture of diameter D.
 
@@ -1469,7 +1469,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Slit: Δθ_0 = 2λ/a   |   Circular Aperture: θ_R = 1.22 λ / D`
 
 ### #90 · Irodov 5.134 — Missing Orders in Double-Slit & Resolving Power of a Grating (`Olympiad` · Diffraction)
-**Live Animated Visualizer:** [Open `#irodov-90` →](https://abitnav.github.io/physics-sim/#irodov-90)
+**Live Animated Visualizer:** [Open `#irodov-90` →](https://eabhisoft.github.io/physics-sim/#irodov-90)
 
 **Problem:** A diffraction grating has N slits of width a and spacing d. Which interference orders vanish, and what is the grating’s spectral resolving power λ/Δλ in order m?
 
@@ -1484,7 +1484,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Missing orders: m = p(d/a)   |   Resolving Power: R = m N`
 
 ### #91 · Irodov 5.162 — Brewster’s Angle & Malus’s Law Through N Cascaded Polarizers (`Classic Trick` · Polarization)
-**Live Animated Visualizer:** [Open `#irodov-91` →](https://abitnav.github.io/physics-sim/#irodov-91)
+**Live Animated Visualizer:** [Open `#irodov-91` →](https://eabhisoft.github.io/physics-sim/#irodov-91)
 
 **Problem:** Find the angle of incidence θ_B where reflected light is 100% linearly polarized, and compute the transmitted intensity through N polarizers each rotated by π/(2N) between two crossed polarizers!
 
@@ -1499,7 +1499,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `tan θ_B = n   |   I_N = I₀ [cos²(π / 2N)]^N → I₀ as N → ∞!`
 
 ### #92 · Irodov 5.188 — Radiation Pressure Force on a Perfectly Reflecting Sphere (`JEE Adv` · Quantum Optics)
-**Live Animated Visualizer:** [Open `#irodov-92` →](https://abitnav.github.io/physics-sim/#irodov-92)
+**Live Animated Visualizer:** [Open `#irodov-92` →](https://eabhisoft.github.io/physics-sim/#irodov-92)
 
 **Problem:** A parallel light beam of intensity I strikes a sphere of radius R. Show that the radiation pressure force F = π R² I / c is the SAME whether the sphere is totally absorbing OR perfectly reflecting!
 
@@ -1519,7 +1519,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 ## Part VI — Atomic & Nuclear Physics
 
 ### #93 · Irodov 6.14 — Maximum Potential Reached by an Isolated Illuminated Metal Sphere (`JEE Adv` · Photoelectric)
-**Live Animated Visualizer:** [Open `#irodov-93` →](https://abitnav.github.io/physics-sim/#irodov-93)
+**Live Animated Visualizer:** [Open `#irodov-93` →](https://eabhisoft.github.io/physics-sim/#irodov-93)
 
 **Problem:** An isolated copper sphere (work function φ) is irradiated by UV light of wavelength λ. What steady positive electrostatic potential V_max does it charge up to?
 
@@ -1534,7 +1534,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `V_max = (hc/λ − φ) / e`
 
 ### #94 · Irodov 6.32 — Compton Scattering Wavelength Shift & Recoil Electron Energy (`Classic Trick` · Compton Effect)
-**Live Animated Visualizer:** [Open `#irodov-94` →](https://abitnav.github.io/physics-sim/#irodov-94)
+**Live Animated Visualizer:** [Open `#irodov-94` →](https://eabhisoft.github.io/physics-sim/#irodov-94)
 
 **Problem:** An X-ray photon of wavelength λ scatters at angle θ off a stationary free electron. Derive the wavelength shift Δλ and maximum kinetic energy of the recoiling electron.
 
@@ -1549,7 +1549,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `Δλ = (h / m_e c)(1 − cos θ),   λ_C = 2.426 pm`
 
 ### #95 · Irodov 6.56 — Rutherford Hyperbolic Scattering Angle vs. Impact Parameter (`Olympiad` · Scattering)
-**Live Animated Visualizer:** [Open `#irodov-95` →](https://abitnav.github.io/physics-sim/#irodov-95)
+**Live Animated Visualizer:** [Open `#irodov-95` →](https://eabhisoft.github.io/physics-sim/#irodov-95)
 
 **Problem:** An alpha particle of kinetic energy T approaches a heavy nucleus Ze with impact parameter b. Find the exact scattering angle θ and closest approach distance r_min.
 
@@ -1564,7 +1564,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `tan(θ/2) = Z e² / (2πε₀ b T)   (for α-particle q = 2e)`
 
 ### #96 · Irodov 6.78 — Positronium vs. Hydrogen Energy Levels & Recoil Shift (`JEE Adv` · Bohr Atom)
-**Live Animated Visualizer:** [Open `#irodov-96` →](https://abitnav.github.io/physics-sim/#irodov-96)
+**Live Animated Visualizer:** [Open `#irodov-96` →](https://eabhisoft.github.io/physics-sim/#irodov-96)
 
 **Problem:** Compare the ground-state binding energy and Bohr radius of Positronium (an e⁻–e⁺ bound pair) to ordinary Hydrogen.
 
@@ -1579,7 +1579,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `E₁(Ps) = −6.8 eV,   a(Ps) = 2 a₀ = 1.058 Å`
 
 ### #97 · Irodov 6.104 — Particle in a 1D Infinite Quantum Well & Zero-Point Energy (`JEE Adv` · Quantum Mechanics)
-**Live Animated Visualizer:** [Open `#irodov-97` →](https://abitnav.github.io/physics-sim/#irodov-97)
+**Live Animated Visualizer:** [Open `#irodov-97` →](https://eabhisoft.github.io/physics-sim/#irodov-97)
 
 **Problem:** An electron is trapped in a 1D rigid box of width L. Find its quantized energy eigenvalues E_n and explain why E₁ cannot be zero.
 
@@ -1594,7 +1594,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `E_n = n² h² / (8 m L²),   ψ_n(x) = √(2/L) sin(nπx/L)`
 
 ### #98 · Irodov 6.128 — Heisenberg Uncertainty Estimate of the Hydrogen Ground State (`Olympiad` · Uncertainty)
-**Live Animated Visualizer:** [Open `#irodov-98` →](https://abitnav.github.io/physics-sim/#irodov-98)
+**Live Animated Visualizer:** [Open `#irodov-98` →](https://eabhisoft.github.io/physics-sim/#irodov-98)
 
 **Problem:** Use Δr · Δp ~ ħ alone (without solving Schrödinger’s PDE!) to estimate the minimum energy and Bohr radius of the Hydrogen atom.
 
@@ -1609,7 +1609,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `r_min = 4πε₀ ħ² / (m e²) = a₀,   E_min = −13.6 eV`
 
 ### #99 · Irodov 6.154 — Radioactive Parent–Daughter Decay Chain (Bateman Equation) (`Olympiad` · Nuclear Decay)
-**Live Animated Visualizer:** [Open `#irodov-99` →](https://abitnav.github.io/physics-sim/#irodov-99)
+**Live Animated Visualizer:** [Open `#irodov-99` →](https://eabhisoft.github.io/physics-sim/#irodov-99)
 
 **Problem:** Parent nuclei A (initial N₀, constant λ₁) decay into radioactive daughter B (constant λ₂), which decays into stable C. Find N₂(t) and the exact time t_max when daughter population peaks!
 
@@ -1624,7 +1624,7 @@ Curated set of **100 classic problems** from I.E. Irodov (*Problems in General P
 **Final Answer:** `t_max = ln(λ₂ / λ₁) / (λ₂ − λ₁)`
 
 ### #100 · Irodov 6.182 — Threshold Kinetic Energy of an Endothermic Nuclear Reaction (`Classic Trick` · Nuclear Reactions)
-**Live Animated Visualizer:** [Open `#irodov-100` →](https://abitnav.github.io/physics-sim/#irodov-100)
+**Live Animated Visualizer:** [Open `#irodov-100` →](https://eabhisoft.github.io/physics-sim/#irodov-100)
 
 **Problem:** A projectile of mass m₁ strikes a stationary target nucleus m₂ to trigger an endothermic reaction absorbing energy |Q| (Q < 0). Why is T_th strictly GREATER than |Q|?
 

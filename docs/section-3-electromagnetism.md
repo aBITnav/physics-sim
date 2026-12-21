@@ -2,12 +2,12 @@
 
 > *"Electric and magnetic fields are not mathematical bookkeeping tricks—they carry real energy, real momentum, and travel across empty space on their own at $c = 1/\sqrt{\mu_0\varepsilon_0}$."* — H.C. Verma style
 
-[Launch Section III Live 3D Lab →](https://abitnav.github.io/physics-sim/#ch-14)
+[Launch Section III Live 3D Lab →](https://eabhisoft.github.io/physics-sim/#ch-14)
 
 ---
 
 ## Chapter 14 — Electrostatics: 3D Dipole Field & Potential
-**Live 3D Sim:** [`#ch-14` — 3D Electric Dipole Streamlines & Axial $V(x), E_x(x)$](https://abitnav.github.io/physics-sim/#ch-14)
+**Live 3D Sim:** [`#ch-14` — 3D Electric Dipole Streamlines & Axial $V(x), E_x(x)$](https://eabhisoft.github.io/physics-sim/#ch-14)
 
 ### Physical Intuition
 Charges do not reach across empty space instantaneously; a charge modifies the surrounding space into an **electric field $\vec{E}(\vec{r})$**, and another charge feels the local field where it sits. Because electrostatic fields are conservative ($\nabla \times \vec{E} = \vec{0}$), every 3D field pattern can be compressed into a single scalar landscape—the **electric potential $V(\vec{r})$**—with field lines always running downhill perpendicular to equipotential surfaces ($\vec{E} = -\nabla V$).
@@ -28,7 +28,7 @@ Charges do not reach across empty space instantaneously; a charge modifies the s
 ---
 
 ## Chapter 15 — Capacitors, Dielectrics & RC Transients
-**Live 3D Sim:** [`#ch-15` — 3D Parallel Plates, Sliding Dielectric & RC Charging](https://abitnav.github.io/physics-sim/#ch-15)
+**Live 3D Sim:** [`#ch-15` — 3D Parallel Plates, Sliding Dielectric & RC Charging](https://eabhisoft.github.io/physics-sim/#ch-15)
 
 ### Physical Intuition
 A capacitor stores energy not "on the metal plates" but **inside the electric field** between them ($u_E = \frac{1}{2}\varepsilon_0 E^2$). When you slide a dielectric slab of constant $\kappa$ between the plates, bound polarization charges appear on the dielectric faces, opposing the applied field and lowering the energy density for a fixed free charge $Q$—which means the **fringing field physically sucks the dielectric slab inward**!
@@ -49,7 +49,7 @@ A capacitor stores energy not "on the metal plates" but **inside the electric fi
 ---
 
 ## Chapter 16 — Current Electricity: Drift & Maximum Power
-**Live 3D Sim:** [`#ch-16` — 3D Metallic Conductor Electron Drift & Maximum Power Transfer](https://abitnav.github.io/physics-sim/#ch-16)
+**Live 3D Sim:** [`#ch-16` — 3D Metallic Conductor Electron Drift & Maximum Power Transfer](https://eabhisoft.github.io/physics-sim/#ch-16)
 
 ### Physical Intuition
 Electrons inside copper zip randomly in thermal chaos at $\sim 10^5\text{ m/s}$, colliding with lattice ions every $\tau \sim 10^{-14}\text{ s}$. Turning on an electric field adds a tiny steady **drift velocity** $v_d \sim 0.1\text{ mm/s}$—slower than a snail! Yet lights turn on instantaneously because the **electric field signal** propagates along the wire at nearly the speed of light, nudging every electron along the circuit simultaneously.
@@ -68,7 +68,7 @@ Electrons inside copper zip randomly in thermal chaos at $\sim 10^5\text{ m/s}$,
 ---
 
 ## Chapter 17 — Magnetism: 3D Helical Lorentz Force
-**Live 3D Sim:** [`#ch-17` — 3D Helical Cyclotron Trajectory in Uniform $\vec{B}$](https://abitnav.github.io/physics-sim/#ch-17)
+**Live 3D Sim:** [`#ch-17` — 3D Helical Cyclotron Trajectory in Uniform $\vec{B}$](https://eabhisoft.github.io/physics-sim/#ch-17)
 
 ### Physical Intuition
 The magnetic Lorentz force $\vec{F} = q(\vec{v} \times \vec{B})$ is **always perpendicular to the velocity $\vec{v}$**. Therefore a static magnetic field can **never speed up or slow down** a charged particle—it can only curve its direction! Split initial velocity into $v_\parallel$ (along $\vec{B}$, untouched) and $v_\perp$ (perpendicular to $\vec{B}$, bent into a circle), and the combined 3D trajectory is an exact **helix**.
@@ -86,7 +86,7 @@ The magnetic Lorentz force $\vec{F} = q(\vec{v} \times \vec{B})$ is **always per
 ---
 
 ## Chapter 18 — Electromagnetic Induction (Faraday & Lenz)
-**Live 3D Sim:** [`#ch-18` — 3D Solenoid, Oscillating Magnet & $\Phi(t)$ vs. $\mathcal{E}(t)$](https://abitnav.github.io/physics-sim/#ch-18)
+**Live 3D Sim:** [`#ch-18` — 3D Solenoid, Oscillating Magnet & $\Phi(t)$ vs. $\mathcal{E}(t)$](https://eabhisoft.github.io/physics-sim/#ch-18)
 
 ### Physical Intuition
 A steady magnetic field—no matter how gigantic—induces **zero EMF**. Nature responds only to the **rate of change** of magnetic flux $\Phi_B = \int \vec{B}\cdot d\vec{A}$. And Lenz's Law (the minus sign in Faraday's Law) is not an arbitrary rule—it is **conservation of energy** enforcing itself: if the induced current aided the magnet's motion instead of opposing it, the magnet would accelerate forever, creating free energy out of nothing!
@@ -105,7 +105,7 @@ A steady magnetic field—no matter how gigantic—induces **zero EMF**. Nature 
 ---
 
 ## Chapter 19 — Alternating Current & LCR Resonance
-**Live 3D Sim:** [`#ch-19` — 3D Rotating Phasors, Trailing Waves & LCR Resonance Peak](https://abitnav.github.io/physics-sim/#ch-19)
+**Live 3D Sim:** [`#ch-19` — 3D Rotating Phasors, Trailing Waves & LCR Resonance Peak](https://eabhisoft.github.io/physics-sim/#ch-19)
 
 ### Physical Intuition
 An inductor fights *changes* in current (voltage leads current by $+90^\circ$), while a capacitor fights *changes* in voltage (voltage lags current by $-90^\circ$). Representing sinusoids as **rotating 3D phasors** turns ugly differential equations into triangle geometry! At the exact angular frequency $\omega_0 = 1/\sqrt{LC}$, the opposing reactances $X_L = \omega L$ and $X_C = 1/(\omega C)$ **cancel each other out completely**—leaving pure resistance $Z = R$ and a razor-sharp current surge.
@@ -125,7 +125,7 @@ An inductor fights *changes* in current (voltage leads current by $+90^\circ$), 
 ---
 
 ## Chapter 20 — Electromagnetic Waves (3D $\vec{E} \perp \vec{B}$ Propagation)
-**Live 3D Sim:** [`#ch-20` — 3D Orthogonal $\vec{E} \perp \vec{B}$ Linear/Circular Polarization & Poynting Flux](https://abitnav.github.io/physics-sim/#ch-20)
+**Live 3D Sim:** [`#ch-20` — 3D Orthogonal $\vec{E} \perp \vec{B}$ Linear/Circular Polarization & Poynting Flux](https://eabhisoft.github.io/physics-sim/#ch-20)
 
 ### Physical Intuition
 Maxwell noticed an asymmetry in Ampère's Law: a changing magnetic field creates an electric field (Faraday), so a changing electric field—the **displacement current** $\varepsilon_0 \frac{d\Phi_E}{dt}$—must likewise create a magnetic field! Once coupled, $\vec{E}$ and $\vec{B}$ leapfrog each other endlessly through vacuum as a self-sustaining transverse wave at speed $c = 1/\sqrt{\mu_0\varepsilon_0} \approx 3\times 10^8\text{ m/s}$, revealing that **light itself is an electromagnetic wave**.
