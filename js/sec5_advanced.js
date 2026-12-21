@@ -1,3 +1,10 @@
+/*
+ * Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+ * Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+ * SPDX-License-Identifier: LicenseRef-EASL-1.0
+ * https://abitnav.github.io/eAbhiSoft/license.html
+ */
+
 /* ==========================================================================
    Section V — Advanced Physics, Chaos & Nonlinear Dynamics (RK4 + Advanced Graphs)
      adv-01: Double Pendulum Chaos & Twin Lyapunov Divergence (Phase Portrait)
