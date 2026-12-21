@@ -2,12 +2,12 @@
 
 > *"Temperature is not heat, heat is not internal energy, and a wave does not transport matter—once you stop confusing these three pairs, half of thermal physics and acoustics becomes crystal clear."* — H.C. Verma style
 
-[Launch Section II Live 3D Lab →](https://abitnav.github.io/physics-sim/#ch-09)
+[Launch Section II Live 3D Lab →](https://eabhisoft.github.io/physics-sim/#ch-09)
 
 ---
 
 ## Chapter 09 — Thermal Properties & Phase Transitions
-**Live 3D Sim:** [`#ch-09` — 3D Vibrating Molecular Lattice & $T(Q)$ Latent-Heat Curve](https://abitnav.github.io/physics-sim/#ch-09)
+**Live 3D Sim:** [`#ch-09` — 3D Vibrating Molecular Lattice & $T(Q)$ Latent-Heat Curve](https://eabhisoft.github.io/physics-sim/#ch-09)
 
 ### Physical Intuition
 At the microscopic level, adding thermal energy $dQ$ does one of two distinct jobs:
@@ -30,7 +30,7 @@ At the microscopic level, adding thermal energy $dQ$ does one of two distinct jo
 ---
 
 ## Chapter 10 — Kinetic Theory of Gases (Maxwell-Boltzmann)
-**Live 3D Sim:** [`#ch-10` — 3D Gas Chamber & Maxwell-Boltzmann Speed Distribution](https://abitnav.github.io/physics-sim/#ch-10)
+**Live 3D Sim:** [`#ch-10` — 3D Gas Chamber & Maxwell-Boltzmann Speed Distribution](https://eabhisoft.github.io/physics-sim/#ch-10)
 
 ### Physical Intuition
 Pressure is not a static mystical push—it is the **time-averaged impulse per unit area** from billions of elastic molecular bombardments against the container walls. Even at a fixed temperature $T$, molecules do **not** share the same speed: collisions continually redistribute energy into the asymmetric **Maxwell-Boltzmann distribution**. Heating the gas flattens and broadens the peak rightward while keeping the total area under $f(v)$ strictly equal to $1$.
@@ -52,7 +52,7 @@ Pressure is not a static mystical push—it is the **time-averaged impulse per u
 ---
 
 ## Chapter 11 — Thermodynamics: Carnot Cycle & $P$-$V$ Work
-**Live 3D Sim:** [`#ch-11` — 3D Piston-Cylinder & Shaded Carnot $P$-$V$ Indicator Diagram](https://abitnav.github.io/physics-sim/#ch-11)
+**Live 3D Sim:** [`#ch-11` — 3D Piston-Cylinder & Shaded Carnot $P$-$V$ Indicator Diagram](https://eabhisoft.github.io/physics-sim/#ch-11)
 
 ### Physical Intuition
 The First Law of Thermodynamics is energy conservation with a crucial geometric distinction: **internal energy $U$ is a state function** (depends only on where you are on the $P$-$V$ plane), whereas **heat $Q$ and work $W = \int P\,dV$ are path functions** (depend on the route you took). Around a closed clockwise cycle, $\Delta U_{\text{cycle}} = 0$, so the **enclosed loop area equals the net work output $W_{\text{net}} = Q_H - Q_C$**.
@@ -77,7 +77,7 @@ The First Law of Thermodynamics is energy conservation with a crucial geometric 
 ---
 
 ## Chapter 12 — Oscillations: SHM, Phasor Helix & Damping
-**Live 3D Sim:** [`#ch-12` — 3D Rotating Phasor Helix Projected onto Damped SHM](https://abitnav.github.io/physics-sim/#ch-12)
+**Live 3D Sim:** [`#ch-12` — 3D Rotating Phasor Helix Projected onto Damped SHM](https://eabhisoft.github.io/physics-sim/#ch-12)
 
 ### Physical Intuition
 Simple Harmonic Motion is **uniform circular motion viewed from the side**. Extend that circle smoothly along the time axis in 3D and you obtain a **phasor helix**: its shadow on the horizontal wall is $x(t) = A\cos(\omega t + \phi)$ and its shadow on the vertical wall is $v(t)/\omega = -A\sin(\omega t + \phi)$—making the $90^\circ$ phase lead of velocity and $180^\circ$ phase opposition of acceleration visually obvious without algebra.
@@ -100,7 +100,7 @@ Simple Harmonic Motion is **uniform circular motion viewed from the side**. Exte
 ---
 
 ## Chapter 13 — Waves: Superposition, Beats & Doppler
-**Live 3D Sim:** [`#ch-13` — 3D Standing Waves, Beats & Doppler Wavefront Cones](https://abitnav.github.io/physics-sim/#ch-13)
+**Live 3D Sim:** [`#ch-13` — 3D Standing Waves, Beats & Doppler Wavefront Cones](https://eabhisoft.github.io/physics-sim/#ch-13)
 
 ### Physical Intuition
 A mechanical wave is a **propagating disturbance of phase and energy**, not matter. When two waves cross the same linear medium, they pass straight through each other without scattering—the net displacement is simply their algebraic sum (**Superposition Principle**). Depending on how the two waves relate, superposition births three iconic phenomena:
